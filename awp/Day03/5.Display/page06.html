@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex</title>
+    <style>
+        .mydiv {
+            width: 100px;
+            height: 100px;
+
+        }
+
+        #container {
+            display: flex;
+            flex-direction: row;
+            /* flex-direction: row-reverse; */
+            /* flex-direction: column; */
+            /* flex-direction: column-reverse; */
+
+            /* justify-content: center; */
+            /* justify-content: space-around; */
+            /* justify-content: space-between; */
+            /* justify-content: space-evenly; */
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div class="mydiv" style="background-color: #b1dff4;">1</div>
+        <div class="mydiv" style="background-color: aquamarine;">2</div>
+        <div class="mydiv" style="background-color: bisque;">3</div>
+        <div class="mydiv" style="background-color: burlywood;">4</div>
+    </div>
+</body>
+
+</html>

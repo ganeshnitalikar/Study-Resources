@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function Person(name, age) {
+            this.name = name;
+            this.age = age
+        }
+
+        Person.prototype.displayPerson = function () {
+            console.log('Name - ' + this.name)
+            console.log('Age - ' + this.age)
+        }
+
+        function Employee(id, name, age, salary) {
+            Person.call(this, name, age)
+            this.id = id
+            this.salary = salary
+        }
+
+        Employee.prototype.displayEmployee = function () {
+            console.log('Id - ' + this.id)
+            console.log('Salary - ' + this.salary)
+        }
+
+        // way-1
+        // Employee.prototype = Person.prototype
+
+        // way-2 -> Testing
+        //Employee.prototype.__proto__ = Person.prototype
+
+        // way-3
+        //Employee.prototype = Object.create(Person.prototype)
+
+        // way-4
+        // Most recommneded way for performing the Porotype inheritance
+        Object.setPrototypeOf(Employee.prototype, Person.prototype)
+
+        const p1 = new Person('Anil', 35)
+        p1.displayPerson()
+        console.log(p1)
+
+        const e1 = new Employee(1, 'Mukesh', 40, 10000)
+        console.log(e1)
+        //e1.displayEmployee()
+        //e1.displayPerson()
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+      // get root element
+      const root = document.getElementById('root')
+
+      // variables
+      const personName = 'person1'
+      const address = 'pune'
+      const email = 'person1@test.com'
+
+      // object
+      const person = {
+        name: 'person2',
+        address: 'mumbai',
+        email: 'person2@test.com',
+      }
+
+      // array of strings
+      const hobbies = [
+        'reading books',
+        'playing cricket',
+        'watching web series',
+        'coding',
+      ]
+
+      // array of objects
+      const cars = [
+        { model: 'triber', company: 'renault', price: 10 },
+        { model: 'i20', company: 'hyundai', price: 12 },
+        { model: 'H9', company: 'Haval', price: 30 },
+      ]
+
+      // create user interface using react elements
+      const div = (
+        <div>
+          <h1>React Application1</h1>
+
+          <div>
+            <h2>Person Information using object</h2>
+            <div>Name: {person['name']}</div>
+            <div>Address: {person['address']}</div>
+            <div>Email: {person.email}</div>
+          </div>
+          <hr />
+
+          <div>
+            <h2>Person Information using variables</h2>
+            <div>Name: {personName}</div>
+            <div>Address: {address}</div>
+            <div>Email: {email}</div>
+          </div>
+          <hr />
+
+          <div>
+            <h2>Hobbies</h2>
+            {hobbies.map((hobby, index) => {
+              return (
+                <div key={index}>
+                  <div>{hobby}</div>
+                </div>
+              )
+            })}
+          </div>
+          <hr />
+
+          <div>
+            <h2>Cars</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>Company</th>
+                  <th>Price</th>
+                </tr>
+              </thead>
+              <tbody>
+                {cars.map((car, index) => {
+                  return (
+                    <tr key={index}>
+                      <td>{car['model']}</td>
+                      <td>{car['company']}</td>
+                      <td>{car['price']}</td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )
+
+      // render the element
+      ReactDOM.createRoot(root).render(div)
+    </script>
+  </body>
+</html>

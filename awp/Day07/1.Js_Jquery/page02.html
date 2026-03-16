@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Adding the JQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+    <h1 id="id_h1">Heading</h1>
+    <button onclick="changeH1()">changeH1</button>
+
+    <script>
+        function changeH1() {
+            // const h1 = document.getElementById('id_h1')
+            // console.log(h1)
+            // console.dir(h1)
+            // h1.innerText = "Sunbeam"
+
+            // Id selector
+            //const h1 = jQuery('#id_h1')
+            // const h1 = $('#id_h1')
+            //console.log(h1)
+            //console.dir(h1)
+            //h1.text('Sunbeam')
+
+            $('#id_h1').text('sunbeam')
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,518 @@
+Logged at 1/1/2026 9:59:59 AM: -------------------------------------
+-----------------------------------------
+Logged at 1/1/2026 9:59:59 AM: Excpetion while calling /Show/Error
+-----------------------------------------
+Logged at 1/1/2026 9:59:59 AM: Actual Message : Some Exception!
+-----------------------------------------
+Logged at 1/1/2026 9:59:59 AM: Stack Trace :    at DemoMVCEF.Controllers.HomeController.Edit(Int32 id) in D:\SBPune\SunbeamPune\DemoMVCEF\Controllers\HomeController.cs:line 35
+   at lambda_method45(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+-----------------------------------------
+Logged at 1/1/2026 9:59:59 AM: -------------------------------------
+-----------------------------------------
+Logged at 1/1/2026 10:01:50 AM: -------------------------------------
+-----------------------------------------
+Logged at 1/1/2026 10:01:50 AM: Excpetion while calling /Show/Error
+-----------------------------------------
+Logged at 1/1/2026 10:01:50 AM: Actual Message : Some Exception!
+-----------------------------------------
+Logged at 1/1/2026 10:01:50 AM: Stack Trace :    at DemoMVCEF.Controllers.HomeController.Edit(Int32 id) in D:\SBPune\SunbeamPune\DemoMVCEF\Controllers\HomeController.cs:line 35
+   at lambda_method45(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+-----------------------------------------
+Logged at 1/1/2026 10:01:50 AM: -------------------------------------
+-----------------------------------------
+Logged at 1/1/2026 11:18:22 AM: -------------------------------------
+-----------------------------------------
+Logged at 1/1/2026 11:18:22 AM: Excpetion while calling /Show/Error
+-----------------------------------------
+Logged at 1/1/2026 11:18:22 AM: Actual Message : An error occurred while saving the entity changes. See the inner exception for details.
+-----------------------------------------
+Logged at 1/1/2026 11:18:22 AM: Stack Trace :    at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSet(Int32 startCommandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at DemoMVCEF.Controllers.HomeController.AfterCreate(Emp emp) in D:\SBPune\SunbeamPune\DemoMVCEF\Controllers\HomeController.cs:line 30
+   at lambda_method61(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+-----------------------------------------
+Logged at 1/1/2026 11:18:22 AM: -------------------------------------
+-----------------------------------------
+Logged at 1/1/2026 11:18:32 AM: -------------------------------------
+-----------------------------------------
+Logged at 1/1/2026 11:18:32 AM: Excpetion while calling /Show/Error
+-----------------------------------------
+Logged at 1/1/2026 11:18:32 AM: Actual Message : An error occurred while saving the entity changes. See the inner exception for details.
+-----------------------------------------
+Logged at 1/1/2026 11:18:32 AM: Stack Trace :    at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSet(Int32 startCommandIndex, RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.Consume(RelationalDataReader reader)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.Execute(IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.Execute(IEnumerable`1 commandBatches, IRelationalConnection connection)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChanges(IList`1 entries)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(IList`1 entriesToSave)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(StateManager stateManager, Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.<>c.<SaveChanges>b__112_0(DbContext _, ValueTuple`2 t)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges(Boolean acceptAllChangesOnSuccess)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChanges()
+   at DemoMVCEF.Controllers.HomeController.AfterCreate(Emp emp) in D:\SBPune\SunbeamPune\DemoMVCEF\Controllers\HomeController.cs:line 30
+   at lambda_method61(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+-----------------------------------------
+Logged at 1/1/2026 11:18:32 AM: -------------------------------------
+-----------------------------------------
+Logged at 1/1/2026 12:06:32 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 12:06:49 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 12:06:52 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:06:57 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:07:18 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:07:19 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:07:19 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:07:19 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:08:31 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:08:40 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:08:55 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:09:03 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:13:47 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 12:13:50 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 12:13:50 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:13:52 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:13:55 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:13:55 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:13:55 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:13:56 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:19:46 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 12:19:51 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 12:19:52 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:19:52 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:19:56 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:19:56 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:19:56 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:19:57 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:20:40 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:20:44 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:20:44 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:20:44 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:22:18 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 12:22:24 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 12:22:24 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:22:25 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:22:31 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:22:31 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:22:31 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:22:32 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:23:34 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:23:44 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 12:23:47 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:23:49 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:23:50 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 12:23:52 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 12:23:53 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 12:23:53 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:03:18 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 1:03:18 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 1:03:18 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:03:18 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:03:34 PM:  Calling /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:03:34 PM:  Called /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:03:34 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:03:34 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:03:40 PM:  Calling /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:03:40 PM:  Called /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:03:40 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:03:40 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:03:42 PM:  Calling /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:03:42 PM:  Called /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:03:42 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:03:42 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:04:17 PM:  Calling /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:04:17 PM:  Called /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:04:17 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:04:17 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:04:47 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 1:04:47 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 1:04:47 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:04:47 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:04:55 PM:  Calling /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:04:55 PM:  Called /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:04:55 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:04:55 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:22 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 1:06:22 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 1:06:22 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:22 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:27 PM:  Calling /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:06:27 PM:  Called /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:06:27 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:27 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:40 PM:  Calling /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:06:40 PM:  Called /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:06:40 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:40 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:40 PM:  Calling /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:06:40 PM:  Called /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:06:40 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:40 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:41 PM:  Calling /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:06:41 PM:  Called /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:06:41 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:41 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:41 PM:  Calling /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:06:41 PM:  Called /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:06:41 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:41 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:42 PM:  Calling /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:06:42 PM:  Called /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:06:42 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:42 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:50 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:06:54 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:06:54 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:06:54 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:10:44 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 1:10:44 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 1:10:44 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:10:44 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:10:48 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:10:49 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:10:49 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:10:49 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:00 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 1:11:00 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 1:11:00 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:00 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:10 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 1:11:10 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 1/1/2026 1:11:10 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:10 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:10 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:11:10 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:11:10 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:10 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:14 PM:  Calling /Home/Edit/16
+-----------------------------------------
+Logged at 1/1/2026 1:11:14 PM:  Called /Home/Edit/16
+-----------------------------------------
+Logged at 1/1/2026 1:11:14 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:14 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:18 PM:  Calling /Home/AfterEdit
+-----------------------------------------
+Logged at 1/1/2026 1:11:18 PM:  Called /Home/AfterEdit
+-----------------------------------------
+Logged at 1/1/2026 1:11:18 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:18 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:18 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:11:18 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:11:18 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:18 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:21 PM:  Calling /Home/Delete/5
+-----------------------------------------
+Logged at 1/1/2026 1:11:21 PM:  Called /Home/Delete/5
+-----------------------------------------
+Logged at 1/1/2026 1:11:21 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:21 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:21 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:11:21 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:11:21 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:11:21 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:12:09 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 1:12:09 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 1:12:09 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:12:09 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:15:34 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 1:15:34 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 1:15:34 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:15:34 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:15:40 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:15:41 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 1/1/2026 1:15:41 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:15:41 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:15:44 PM:  Calling /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:15:44 PM:  Called /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:15:44 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:15:44 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:17:30 PM:  Calling /
+-----------------------------------------
+Logged at 1/1/2026 1:17:30 PM:  Called /
+-----------------------------------------
+Logged at 1/1/2026 1:17:30 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:17:30 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:18:06 PM:  Calling /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:18:06 PM:  Called /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:18:06 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:18:06 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:18:10 PM:  Calling /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:18:10 PM:  Called /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:18:10 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:18:10 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:18:15 PM:  Calling /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:18:15 PM:  Called /Home/Contact
+-----------------------------------------
+Logged at 1/1/2026 1:18:15 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:18:15 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:18:19 PM:  Calling /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:18:19 PM:  Called /Home/About
+-----------------------------------------
+Logged at 1/1/2026 1:18:19 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 1/1/2026 1:18:19 PM:  OnResultExecuted is getting called.
+-----------------------------------------

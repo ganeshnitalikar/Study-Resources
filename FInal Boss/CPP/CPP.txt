@@ -1,0 +1,166 @@
+CPP
+
+Major Pillar 
+- Abstraction 
+- Encapsulation
+- Modularity
+- Hierarchy
+
+Minor Pillars 
+- Typing
+- Concurrency
+- Persistence
+
+Data Type of variable decides four things 
+- Memory , Nature , Operation , Range
+
+Types Of Data Type
+- Fundamental Data Types 
+  void , bool , char, wchar_t, int, float, double
+- Derived Data Types 
+  Array , Function , Pointer , Reference 
+- User Defined Data Types 
+  Enum, Union , Structure, class
+
+Flow Of Execution 
+                                                                    {.so}
+                                                                      |
+                                                                      | Linker
+                                                                      |                                        RAM
+Editor         preprocessor       Compiler        Assembler           |                  Loader (OS API)     
+------> {.cpp} -----------> {.i}------------>{.a}---------->{.o} ----------- >{a.out} --------------------> Heap Section
+                                                						            Empty Space 
+                                                                                                            .rdata section
+                                                                                                            .bss section
+                                                                                                            .data section
+                                                                                                            .text section 
+
+
+
+Message Passing -- Process of calling member function on object 
+
+Scope Resolution Operand(::)
+
+NameSpace - 1) To Avoid name collision 
+            2) To group functionally related/equivalent types together
+  * use scope resolution operator for accessing members of namespace
+  * using namespace namespace_name; for avoiding repeated scope resolution operator
+  * namespace should be global (not inside function/class)
+  * cannot create object of namespace
+  
+
+Constructor - 
+  name same as class
+  doesn't have return type 
+  gets called implicitly
+  called once per object
+  compiler provides default constructor if we don't provide , 
+  if parameterized constructor is provided then compiler does 	not provide default constructor
+  it cannot be static , constant , volatile or virtual
+  can be inline
+  
+member initializer list
+  - if we want to declare data members according to order of data member declaration then we use this
+  - Test(void) : num1(10), num2(20) , num3(30){
+	}
+  - Test(int num1 , int num2 , int num3) : num1(num1), num2(num2) , num3(num3){};
+  - EXCEPT array and string we can initialie any data member in initializer list
+  *constructor deligation - 
+   Point(): Point(1,1){
+}
+   Point(int x, int y) {}
+
+ calling constructor from another constructor
+
+
+Destructor - 
+   - same name as className
+   - doesn't have return type 
+   - designed to call implicitly, but can be called explicitly
+   - can be inline or virtual only 
+   - calling sequence is exactly opposite of constructor
+   - for resources allocated by programmer have to define destructor inside class
+
+
+Constant - 
+  - type qualifier 
+  - don't want to modify the value of variable then we use const keyword
+  - If we declare data member constant then it is mandatory to initialize it using constructors member initializer list.
+
+
+  ^^CONSTANT FUNCTION^^
+ - We can not declare global function constant but we can declare member function
+constant.
+- If we dont want to modify state of current object inside member function then we
+should declare member function constant.
+- Non constant member function get this pointer like: `ClassName *const this`
+- Constant member function get this pointer like: `const ClassName *const this;`
+- We can not delclare following function constant:
+ 1. Global Function
+ 2. Static Member Function
+ 3. Constructor
+ 4. Destructor
+- Since main function is a global function, we can not delcare it constant.
+- We should declare read only function constant. e.g getter function, printRecord
+function etc.
+- In constant member function, if we want to modify state of non constant data
+member then we should use mutable keyword.
+  
+
+**OBJECT AS CONSTANT**
+- If we dont want to modify state of the object then instead of declaring data
+member constant, we should declare object constant.
+- On non constant object, we can call constant as well as non constant memberfunction.
+- On Constant object, we can call only constant member function of the class.   
+
+
+Reference - derived type - internally constant pointer 
+     int num1 = 10 ;
+     int &num2 = num1;
+ manadatory to initialize reference
+ cannot create references of constant value
+ we can create reference to object only
+
+
+ Copy constructor gets called in five conditions
+1. If we pass object as a argument to the function by value then its copy gets created in function parameter. On
+function parameter copy constructor gets called.
+2. If we return object from function by value then its copy gets created inside in memory(anonymous object). On
+anonymous object, copy constructor gets called.
+3. If we initialize object from another object of same class then on newly created object copy constructor gets
+called.
+4. If we throw object then its copy gets created on environmental stack. Compiler invoke copy constructor on object
+created on stack.
+5. If we catch object by value then on catching object copy constructor gets called.
+
+
+oop- 
+major pillars 
+encapsulation , abstraction , modularity , hierarchy 
+minor pillars 
+typing , persistence , Concurrency
+
+static
+diamond problem
+virtual inheritance 
+object slicing 
+upcasting and downcasting
+deep copy , shallow copy
+copy constructor
+friend function and class
+operator overloading
+v-ptr and v-table
+stack unwinding
+
+Enum
+exception handling
+stl
+stream 
+file stream
+file handling
+serialization and deserilization in binary files
+
+
+IMP NOTES - DAY_O3_HELP.md
+	    DAY_05_HELP.md
+            DAY_07_HELP.md

@@ -1,0 +1,41 @@
+﻿@model DemoMVCEF.Models.Emp
+
+@{
+    Layout = "~/Views/Shared/Master.cshtml";
+}
+<div style="margin : 30px">
+    <hr />
+    <a href="/Home/Index" class="btn btn-primary">Back to Home</a>
+    <hr />
+    <div class="table-responsive">
+       <form action="/Home/AfterEdit" method="post">
+            <table class="table table-bordered text-center">
+                <tbody>
+                    <tr>
+                        <td colspan="2">
+                            <input type="hidden" name="No" value="@Model.No" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Name:</td>
+                        <td>
+                            <input type="text" name="Name" value="@Model.Name"/>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Address:</td>
+                        <td>
+                            <input type="text" name="Address" value="@Model.Address"/>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <input type="submit" name="btnSubmit" value="Update Record" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+       </form>
+    </div>
+</div>

@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D8FA44B-B18F-4F6B-84E8-D87A16F52D0D}|07_GenericCollections\\07_GenericCollections.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day04\\day04_soln\\07_genericcollections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D8FA44B-B18F-4F6B-84E8-D87A16F52D0D}|07_GenericCollections\\07_GenericCollections.csproj|solutionrelative:07_genericcollections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1479BC7-C7F4-46EB-A80B-E31C865037B1}|06_LegacyCollections\\06_LegacyCollections.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day04\\day04_soln\\06_legacycollections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1479BC7-C7F4-46EB-A80B-E31C865037B1}|06_LegacyCollections\\06_LegacyCollections.csproj|solutionrelative:06_legacycollections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79CBD75D-A14C-4C74-A9A9-7C63F15E4CD5}|05_Arrays\\05_Arrays.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day04\\day04_soln\\05_arrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79CBD75D-A14C-4C74-A9A9-7C63F15E4CD5}|05_Arrays\\05_Arrays.csproj|solutionrelative:05_arrays\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E834EB0-D78B-4A62-8845-B9DF1ABDA58B}|04_GenericDelegates\\04_GenericDelegates.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day04\\day04_soln\\04_genericdelegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E834EB0-D78B-4A62-8845-B9DF1ABDA58B}|04_GenericDelegates\\04_GenericDelegates.csproj|solutionrelative:04_genericdelegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEA9A1C4-630A-4B00-BD2D-17582AFE0CE3}|08_Partial\\08_Partial.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day04\\day04_soln\\08_partial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEA9A1C4-630A-4B00-BD2D-17582AFE0CE3}|08_Partial\\08_Partial.csproj|solutionrelative:08_partial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF26223A-9C9B-408D-B720-59DA837DE41C}|03_ButtonClick\\03_ButtonClick.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day04\\day04_soln\\03_buttonclick\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF26223A-9C9B-408D-B720-59DA837DE41C}|03_ButtonClick\\03_ButtonClick.csproj|solutionrelative:03_buttonclick\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF26223A-9C9B-408D-B720-59DA837DE41C}|03_ButtonClick\\03_ButtonClick.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day04\\day04_soln\\03_buttonclick\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF26223A-9C9B-408D-B720-59DA837DE41C}|03_ButtonClick\\03_ButtonClick.csproj|solutionrelative:03_buttonclick\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF26223A-9C9B-408D-B720-59DA837DE41C}|03_ButtonClick\\03_ButtonClick.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day04\\day04_soln\\03_buttonclick\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EF26223A-9C9B-408D-B720-59DA837DE41C}|03_ButtonClick\\03_ButtonClick.csproj|solutionrelative:03_buttonclick\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\07_GenericCollections\\Program.cs",
+              "RelativeDocumentMoniker": "07_GenericCollections\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\07_GenericCollections\\Program.cs",
+              "RelativeToolTip": "07_GenericCollections\\Program.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAQwEkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T06:36:52.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\06_LegacyCollections\\Program.cs",
+              "RelativeDocumentMoniker": "06_LegacyCollections\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\06_LegacyCollections\\Program.cs",
+              "RelativeToolTip": "06_LegacyCollections\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwCcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T06:12:48.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\05_Arrays\\Program.cs",
+              "RelativeDocumentMoniker": "05_Arrays\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\05_Arrays\\Program.cs",
+              "RelativeToolTip": "05_Arrays\\Program.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAA5wHIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:44:30.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\04_GenericDelegates\\Program.cs",
+              "RelativeDocumentMoniker": "04_GenericDelegates\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\04_GenericDelegates\\Program.cs",
+              "RelativeToolTip": "04_GenericDelegates\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwDUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T05:16:22.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\08_Partial\\Program.cs",
+              "RelativeDocumentMoniker": "08_Partial\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\08_Partial\\Program.cs",
+              "RelativeToolTip": "08_Partial\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAywBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:49:55.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\03_ButtonClick\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "03_ButtonClick\\Form1.Designer.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\03_ButtonClick\\Form1.Designer.cs",
+              "RelativeToolTip": "03_ButtonClick\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:18:54.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\03_ButtonClick\\Form1.cs",
+              "RelativeDocumentMoniker": "03_ButtonClick\\Form1.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\03_ButtonClick\\Form1.cs",
+              "RelativeToolTip": "03_ButtonClick\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:17:58.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\03_ButtonClick\\Form1.cs",
+              "RelativeDocumentMoniker": "03_ButtonClick\\Form1.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day04\\Day04_Soln\\03_ButtonClick\\Form1.cs [Design]",
+              "RelativeToolTip": "03_ButtonClick\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T04:17:55.431Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

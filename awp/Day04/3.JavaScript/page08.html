@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        function f1(n1) {
+            console.log("Inside f1(n1)")
+        }
+
+        function f1(n1, n2) {
+            console.log("Inside f1(n1,n2)")
+        }
+
+        f1() // f1(n1,n2)
+        f1(10)// f1(n1,n2)
+        f1(10, 20)// f1(n1,n2)
+
+
+    </script>
+</body>
+
+</html>

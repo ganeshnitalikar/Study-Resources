@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>This is a header</h1>
+    <p>This is a para</p>
+    <button onclick="sayHello()">sayHello</button>
+    <button onclick="fromDac()">from dac</button>
+    <script>
+        function sayHello() {
+            const h1 = document.firstElementChild.lastElementChild.firstElementChild
+            h1.innerText = "Hello World"
+            console.log(h1)
+            console.dir(h1)
+        }
+
+        function fromDac() {
+            const p = document.firstElementChild.lastElementChild.children[1]
+            p.innerText = 'From Dac'
+            console.log(p)
+            console.dir(p)
+        }
+    </script>
+</body>
+
+</html>

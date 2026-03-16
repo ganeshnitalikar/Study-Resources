@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media screen and (min-width:100px) {
+            #h1 {
+                display: none;
+            }
+
+            #h2 {
+                display: none;
+            }
+
+            #h3 {
+                display: none;
+            }
+
+            #h4 {
+                display: block;
+            }
+
+            body {
+                background-color: antiquewhite;
+            }
+        }
+
+        @media screen and (min-width:240px) {
+            #h1 {
+                display: none;
+            }
+
+            #h2 {
+                display: none;
+            }
+
+            #h3 {
+                display: block;
+            }
+
+            #h4 {
+                display: none;
+            }
+
+            body {
+                background-color: aqua;
+            }
+        }
+
+        @media screen and (min-width:520px) {
+            #h1 {
+                display: none;
+            }
+
+            #h2 {
+                display: block;
+            }
+
+            #h3 {
+                display: none;
+            }
+
+            #h4 {
+                display: none;
+            }
+
+            body {
+                background-color: aquamarine;
+            }
+        }
+
+        @media screen and (min-width:720px) {
+            #h1 {
+                display: block;
+            }
+
+            #h2 {
+                display: none;
+            }
+
+            #h3 {
+                display: none;
+            }
+
+            #h4 {
+                display: none;
+            }
+
+            body {
+                background-color: cadetblue;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h2 id="h1">This is heading for 720px</h2>
+    <h2 id="h2">This is heading for 520px</h2>
+    <h2 id="h3">This is heading for 240px</h2>
+    <h2 id="h4">This is heading for 100px</h2>
+</body>
+
+</html>

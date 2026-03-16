@@ -1,0 +1,1182 @@
+ 1994  ls /bin/*sh
+ 1995  cat > msg.txt
+ 1996  stat msg.txt 
+ 1997  man stat
+ 1998  stat -c %F msg.txt 
+ 1999  man stat
+ 2000  stat -c %i msg.txt 
+ 2001  man cp
+ 2002  man ls
+ 2003  cd /dev
+ 2004  ls -l
+ 2005  cd -
+ 2006  ls -l
+ 2007  man chown
+ 2008  sudo chown :root msg.txt 
+ 2009  ls -l
+ 2010  sudo chown root:root msg.txt 
+ 2011  ls -l
+ 2012  sudo chown kiran:root msg.txt 
+ 2013  ls -l
+ 2014  man chmod
+ 2015  ls -l
+ 2016  chmod -rwx msg.txt 
+ 2017  ls -l
+ 2018  cat msg.txt 
+ 2019  cat -ur msg.txt 
+ 2020* cat +rwx msg.txt 
+ 2021  chmod -u -r msg.txt 
+ 2022  ls-l
+ 2023  ls -l
+ 2024  chmod -u-r msg.txt 
+ 2025  ls -l
+ 2026  chmod +rwx msg.txt 
+ 2027  ls -l
+ 2028  cat msg.txt 
+ 2029  ls -l
+ 2030  chmod 0700 msg.txt 
+ 2031  ls -l
+ 2032  chmod 0770 msg.txt 
+ 2033  ls -l
+ 2034  chmod 0777 msg.txt 
+ 2035  ls -l
+ 2036  chmod 0654 msg.txt 
+ 2037  ls -l
+ 2038  chmod 0799 msg.txt 
+ 2039  chmod 777 msg.txt 
+ 2040  ls -l
+ 2041  chmod 999 msg.txt 
+ 2042  pwd
+ 2043  ls 
+ 2044  touch file1
+ 2045  ls
+ 2046  touch .file2
+ 2047  ls
+ 2048  ls -a
+ 2049  man ls
+ 2050  man  man
+ 2051  man printf
+ 2052  man 3 printf
+ 2053  ls
+ 2054  cat fruits.txt
+ 2055  cat > fruits.txt
+ 2056  head fruits.txt 
+ 2057  head -n 5 fruits.txt 
+ 2058  tail fruits.txt 
+ 2059  tail -n 2 fruits.txt 
+ 2060  man tail
+ 2061  man head
+ 2062  sort fruits.txt 
+ 2063  sort -n fruits.txt 
+ 2064  sort fruits.txt 
+ 2065  cat fruits.txt 
+ 2066  uniq fruits.txt 
+ 2067  cat >> fruits.txt 
+ 2068  cat fruits.txt 
+ 2069  uniq fruits.txt 
+ 2070  cat fruits.txt 
+ 2071  uniq fruits.txt 
+ 2072  uniq -n fruits.txt 
+ 2073  uniq -k fruits.txt 
+ 2074  uniq -d fruits.txt 
+ 2075  man uniq
+ 2076  uniq -u fruits.txt 
+ 2077  uniq -c fruits.txt 
+ 2078  rev fruits.txt 
+ 2079  man rev
+ 2080  tac fruits.txt 
+ 2081  cat fruits.txt 
+ 2082  wc fruits.txt 
+ 2083  man wc
+ 2084  ls
+ 2085  file fruits.txt 
+ 2086  file grep/
+ 2087  uname 
+ 2088  uname -a
+ 2089  man unmae
+ 2090* 
+ 2091  uname -m
+ 2092  ls -l -i -s
+ 2093  alias list="ls -i -l -s"
+ 2094  list
+ 2095  unalias list
+ 2096  list
+ 2097  which ls
+ 2098  history
+kiran@kiran:~/Desktop/DAC-OS$ history 100
+ 2000  stat -c %i msg.txt 
+ 2001  man cp
+ 2002  man ls
+ 2003  cd /dev
+ 2004  ls -l
+ 2005  cd -
+ 2006  ls -l
+ 2007  man chown
+ 2008  sudo chown :root msg.txt 
+ 2009  ls -l
+ 2010  sudo chown root:root msg.txt 
+ 2011  ls -l
+ 2012  sudo chown kiran:root msg.txt 
+ 2013  ls -l
+ 2014  man chmod
+ 2015  ls -l
+ 2016  chmod -rwx msg.txt 
+ 2017  ls -l
+ 2018  cat msg.txt 
+ 2019  cat -ur msg.txt 
+ 2020* cat +rwx msg.txt 
+ 2021  chmod -u -r msg.txt 
+ 2022  ls-l
+ 2023  ls -l
+ 2024  chmod -u-r msg.txt 
+ 2025  ls -l
+ 2026  chmod +rwx msg.txt 
+ 2027  ls -l
+ 2028  cat msg.txt 
+ 2029  ls -l
+ 2030  chmod 0700 msg.txt 
+ 2031  ls -l
+ 2032  chmod 0770 msg.txt 
+ 2033  ls -l
+ 2034  chmod 0777 msg.txt 
+ 2035  ls -l
+ 2036  chmod 0654 msg.txt 
+ 2037  ls -l
+ 2038  chmod 0799 msg.txt 
+ 2039  chmod 777 msg.txt 
+ 2040  ls -l
+ 2041  chmod 999 msg.txt 
+ 2042  pwd
+ 2043  ls 
+ 2044  touch file1
+ 2045  ls
+ 2046  touch .file2
+ 2047  ls
+ 2048  ls -a
+ 2049  man ls
+ 2050  man  man
+ 2051  man printf
+ 2052  man 3 printf
+ 2053  ls
+ 2054  cat fruits.txt
+ 2055  cat > fruits.txt
+ 2056  head fruits.txt 
+ 2057  head -n 5 fruits.txt 
+ 2058  tail fruits.txt 
+ 2059  tail -n 2 fruits.txt 
+ 2060  man tail
+ 2061  man head
+ 2062  sort fruits.txt 
+ 2063  sort -n fruits.txt 
+ 2064  sort fruits.txt 
+ 2065  cat fruits.txt 
+ 2066  uniq fruits.txt 
+ 2067  cat >> fruits.txt 
+ 2068  cat fruits.txt 
+ 2069  uniq fruits.txt 
+ 2070  cat fruits.txt 
+ 2071  uniq fruits.txt 
+ 2072  uniq -n fruits.txt 
+ 2073  uniq -k fruits.txt 
+ 2074  uniq -d fruits.txt 
+ 2075  man uniq
+ 2076  uniq -u fruits.txt 
+ 2077  uniq -c fruits.txt 
+ 2078  rev fruits.txt 
+ 2079  man rev
+ 2080  tac fruits.txt 
+ 2081  cat fruits.txt 
+ 2082  wc fruits.txt 
+ 2083  man wc
+ 2084  ls
+ 2085  file fruits.txt 
+ 2086  file grep/
+ 2087  uname 
+ 2088  uname -a
+ 2089  man unmae
+ 2090* 
+ 2091  uname -m
+ 2092  ls -l -i -s
+ 2093  alias list="ls -i -l -s"
+ 2094  list
+ 2095  unalias list
+ 2096  list
+ 2097  which ls
+ 2098  history
+ 2099  history 100
+kiran@kiran:~/Desktop/DAC-OS$ history -n 100
+kiran@kiran:~/Desktop/DAC-OS$ sleep 5
+kiran@kiran:~/Desktop/DAC-OS$ df
+
+kiran@kiran:~/Desktop/DAC-OS$ man df
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ cat < fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ ls /dev
+
+kiran@kiran:~/Desktop/DAC-OS$ cat < fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+
+kiran@kiran:~/Desktop/DAC-OS$ cat 
+one
+one
+two
+two
+thrre
+thrre
+zzz
+zzz
+asdfg
+asdfg
+kiran@kiran:~/Desktop/DAC-OS$ cat > out.txt
+one
+two
+three
+kiran@kiran:~/Desktop/DAC-OS$ cat out.txt 
+one
+two
+three
+kiran@kiran:~/Desktop/DAC-OS$ 
+
+
+kiran@kiran:~/Desktop/DAC-OS$ ls -l
+total 16
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran   14 Oct 25 11:13 out.txt
+
+kiran@kiran:~/Desktop/DAC-OS$ ls -xyz 
+ls: invalid option -- 'y'
+Try 'ls --help' for more information.
+kiran@kiran:~/Desktop/DAC-OS$ ls -xyz 2> err.txt
+kiran@kiran:~/Desktop/DAC-OS$ cat err.txt 
+ls: invalid option -- 'y'
+Try 'ls --help' for more information.
+
+kiran@kiran:~/Desktop/DAC-OS$ ls -l 2> err.txt
+total 16
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 11:20 err.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran   14 Oct 25 11:13 out.txt
+kiran@kiran:~/Desktop/DAC-OS$ ls -l > out.txt 2> err.txt
+kiran@kiran:~/Desktop/DAC-OS$ cat out.txt 
+total 12
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 11:21 err.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 11:21 out.txt
+kiran@kiran:~/Desktop/DAC-OS$ ls -xyz > out.txt 2> err.txt
+kiran@kiran:~/Desktop/DAC-OS$ cat out.txt 
+kiran@kiran:~/Desktop/DAC-OS$ cat err.txt 
+ls: invalid option -- 'y'
+Try 'ls --help' for more information.
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ ls
+err.txt  file1  fruits.txt  grep  msg.txt  out.txt
+kiran@kiran:~/Desktop/DAC-OS$ ls | wc
+      6       6      46
+kiran@kiran:~/Desktop/DAC-OS$ ls | wc > out.txt
+kiran@kiran:~/Desktop/DAC-OS$ cat out.txt 
+      6       6      46
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt | sort
+10
+13
+14
+15
+apple
+apple
+banana
+chiku
+grapes
+Mango
+one
+orange
+peru
+peru
+pineapple
+straberry
+sunbeam
+sunbeam
+kiran@kiran:~/Desktop/DAC-OS$ head -n 8 fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ head -n 7 fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+kiran@kiran:~/Desktop/DAC-OS$ head -n 7 fruits.txt | tail -n  4
+pineapple
+straberry
+apple
+peru
+kiran@kiran:~/Desktop/DAC-OS$ ls -l
+total 20
+-rw-rw-r-- 1 kiran kiran   64 Oct 25 11:21 err.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran   24 Oct 25 11:31 out.txt
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ echo "hello world"
+hello world
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1
+DAC
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1,2
+DAC DBDA
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1,2,3
+DAC DBDA DMC
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1,2,3,4
+DAC DBDA DMC DESD
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1,4
+DAC DESD
+kiran@kiran:~/Desktop/DAC-OS$ ls -l | cut -d " " -f1
+total
+-rw-rw-r--
+-rw-rw-r--
+-rw-rw-r--
+drwxrwxr-x
+-rwxrwxrwx
+-rw-rw-r--
+kiran@kiran:~/Desktop/DAC-OS$ cat > india.csv
+15 virat 150
+10 rohit 100       
+20 jassi 65
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ cat india.csv 
+15 virat 150
+10 rohit 100
+20 jassi 65
+kiran@kiran:~/Desktop/DAC-OS$ cat < india.csv | cut -d " " -f1
+15
+10
+20
+kiran@kiran:~/Desktop/DAC-OS$ cat < india.csv | cut -d " " -f1 | sort -n
+10
+15
+20
+kiran@kiran:~/Desktop/DAC-OS$ cat < india.csv | cut -d " " -f2 | sort 
+jassi
+rohit
+virat
+kiran@kiran:~/Desktop/DAC-OS$ cat < india.csv | cut -d " " -f2 
+virat
+rohit
+jassi
+kiran@kiran:~/Desktop/DAC-OS$ ls -l | cut -c " " -f1
+cut: only one type of list may be specified
+Try 'cut --help' for more information.
+kiran@kiran:~/Desktop/DAC-OS$ ls -l | cut -c 4
+a
+-
+-
+-
+x
+-
+x
+-
+kiran@kiran:~/Desktop/DAC-OS$ ls -l
+total 24
+-rw-rw-r-- 1 kiran kiran   64 Oct 25 11:21 err.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rw-rw-r-- 1 kiran kiran   38 Oct 25 11:41 india.csv
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran   24 Oct 25 11:31 out.txt
+
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ echo "linux" | tr 'l' 'L'
+Linux
+kiran@kiran:~/Desktop/DAC-OS$ echo "linux" | tr 'a-z' 'A-Z'
+LINUX
+kiran@kiran:~/Desktop/DAC-OS$ echo "ABCDEF" | tr 'A-Z' 'a-z'
+abcdef
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt | tr "a-z" "A-Z"
+GRAPES
+ORANGE
+PERU
+PINEAPPLE
+STRABERRY
+APPLE
+PERU
+APPLE
+CHIKU
+BANANA
+15
+14
+13
+10
+MANGO
+SUNBEAM
+SUNBEAM
+ONE
+kiran@kiran:~/Desktop/DAC-OS$ ls -l
+kiran@kiran:~/Desktop/DAC-OS$ echo "aaabcd  aa  bsaa" | tr -s 'a'
+abcd  a  bsa
+kiran@kiran:~/Desktop/DAC-OS$ echo "aaabcd  aa  bsaa" | tr -s ' '
+aaabcd aa bsaa
+kiran@kiran:~/Desktop/DAC-OS$ echo "aaabcd  aa  bsaa" | tr -d 'a'
+bcd    bs
+kiran@kiran:~/Desktop/DAC-OS$ echo "aaabcd  aa  bsaa" | tr -d 'a' | tr -s " "
+bcd bs
+kiran@kiran:~/Desktop/DAC-OS$ man history
+kiran@kiran:~/Desktop/DAC-OS$ 
+
+
+
+ 1994  ls /bin/*sh
+ 1995  cat > msg.txt
+ 1996  stat msg.txt 
+ 1997  man stat
+ 1998  stat -c %F msg.txt 
+ 1999  man stat
+ 2000  stat -c %i msg.txt 
+ 2001  man cp
+ 2002  man ls
+ 2003  cd /dev
+ 2004  ls -l
+ 2005  cd -
+ 2006  ls -l
+ 2007  man chown
+ 2008  sudo chown :root msg.txt 
+ 2009  ls -l
+ 2010  sudo chown root:root msg.txt 
+ 2011  ls -l
+ 2012  sudo chown kiran:root msg.txt 
+ 2013  ls -l
+ 2014  man chmod
+ 2015  ls -l
+ 2016  chmod -rwx msg.txt 
+ 2017  ls -l
+ 2018  cat msg.txt 
+ 2019  cat -ur msg.txt 
+ 2020* cat +rwx msg.txt 
+ 2021  chmod -u -r msg.txt 
+ 2022  ls-l
+ 2023  ls -l
+ 2024  chmod -u-r msg.txt 
+ 2025  ls -l
+ 2026  chmod +rwx msg.txt 
+ 2027  ls -l
+ 2028  cat msg.txt 
+ 2029  ls -l
+ 2030  chmod 0700 msg.txt 
+ 2031  ls -l
+ 2032  chmod 0770 msg.txt 
+ 2033  ls -l
+ 2034  chmod 0777 msg.txt 
+ 2035  ls -l
+ 2036  chmod 0654 msg.txt 
+ 2037  ls -l
+ 2038  chmod 0799 msg.txt 
+ 2039  chmod 777 msg.txt 
+ 2040  ls -l
+ 2041  chmod 999 msg.txt 
+ 2042  pwd
+ 2043  ls 
+ 2044  touch file1
+ 2045  ls
+ 2046  touch .file2
+ 2047  ls
+ 2048  ls -a
+ 2049  man ls
+ 2050  man  man
+ 2051  man printf
+ 2052  man 3 printf
+ 2053  ls
+ 2054  cat fruits.txt
+ 2055  cat > fruits.txt
+ 2056  head fruits.txt 
+ 2057  head -n 5 fruits.txt 
+ 2058  tail fruits.txt 
+ 2059  tail -n 2 fruits.txt 
+ 2060  man tail
+ 2061  man head
+ 2062  sort fruits.txt 
+ 2063  sort -n fruits.txt 
+ 2064  sort fruits.txt 
+ 2065  cat fruits.txt 
+ 2066  uniq fruits.txt 
+ 2067  cat >> fruits.txt 
+ 2068  cat fruits.txt 
+ 2069  uniq fruits.txt 
+ 2070  cat fruits.txt 
+ 2071  uniq fruits.txt 
+ 2072  uniq -n fruits.txt 
+ 2073  uniq -k fruits.txt 
+ 2074  uniq -d fruits.txt 
+ 2075  man uniq
+ 2076  uniq -u fruits.txt 
+ 2077  uniq -c fruits.txt 
+ 2078  rev fruits.txt 
+ 2079  man rev
+ 2080  tac fruits.txt 
+ 2081  cat fruits.txt 
+ 2082  wc fruits.txt 
+ 2083  man wc
+ 2084  ls
+ 2085  file fruits.txt 
+ 2086  file grep/
+ 2087  uname 
+ 2088  uname -a
+ 2089  man unmae
+ 2090* 
+ 2091  uname -m
+ 2092  ls -l -i -s
+ 2093  alias list="ls -i -l -s"
+ 2094  list
+ 2095  unalias list
+ 2096  list
+ 2097  which ls
+ 2098  history
+kiran@kiran:~/Desktop/DAC-OS$ history 100
+ 2000  stat -c %i msg.txt 
+ 2001  man cp
+ 2002  man ls
+ 2003  cd /dev
+ 2004  ls -l
+ 2005  cd -
+ 2006  ls -l
+ 2007  man chown
+ 2008  sudo chown :root msg.txt 
+ 2009  ls -l
+ 2010  sudo chown root:root msg.txt 
+ 2011  ls -l
+ 2012  sudo chown kiran:root msg.txt 
+ 2013  ls -l
+ 2014  man chmod
+ 2015  ls -l
+ 2016  chmod -rwx msg.txt 
+ 2017  ls -l
+ 2018  cat msg.txt 
+ 2019  cat -ur msg.txt 
+ 2020* cat +rwx msg.txt 
+ 2021  chmod -u -r msg.txt 
+ 2022  ls-l
+ 2023  ls -l
+ 2024  chmod -u-r msg.txt 
+ 2025  ls -l
+ 2026  chmod +rwx msg.txt 
+ 2027  ls -l
+ 2028  cat msg.txt 
+ 2029  ls -l
+ 2030  chmod 0700 msg.txt 
+ 2031  ls -l
+ 2032  chmod 0770 msg.txt 
+ 2033  ls -l
+ 2034  chmod 0777 msg.txt 
+ 2035  ls -l
+ 2036  chmod 0654 msg.txt 
+ 2037  ls -l
+ 2038  chmod 0799 msg.txt 
+ 2039  chmod 777 msg.txt 
+ 2040  ls -l
+ 2041  chmod 999 msg.txt 
+ 2042  pwd
+ 2043  ls 
+ 2044  touch file1
+ 2045  ls
+ 2046  touch .file2
+ 2047  ls
+ 2048  ls -a
+ 2049  man ls
+ 2050  man  man
+ 2051  man printf
+ 2052  man 3 printf
+ 2053  ls
+ 2054  cat fruits.txt
+ 2055  cat > fruits.txt
+ 2056  head fruits.txt 
+ 2057  head -n 5 fruits.txt 
+ 2058  tail fruits.txt 
+ 2059  tail -n 2 fruits.txt 
+ 2060  man tail
+ 2061  man head
+ 2062  sort fruits.txt 
+ 2063  sort -n fruits.txt 
+ 2064  sort fruits.txt 
+ 2065  cat fruits.txt 
+ 2066  uniq fruits.txt 
+ 2067  cat >> fruits.txt 
+ 2068  cat fruits.txt 
+ 2069  uniq fruits.txt 
+ 2070  cat fruits.txt 
+ 2071  uniq fruits.txt 
+ 2072  uniq -n fruits.txt 
+ 2073  uniq -k fruits.txt 
+ 2074  uniq -d fruits.txt 
+ 2075  man uniq
+ 2076  uniq -u fruits.txt 
+ 2077  uniq -c fruits.txt 
+ 2078  rev fruits.txt 
+ 2079  man rev
+ 2080  tac fruits.txt 
+ 2081  cat fruits.txt 
+ 2082  wc fruits.txt 
+ 2083  man wc
+ 2084  ls
+ 2085  file fruits.txt 
+ 2086  file grep/
+ 2087  uname 
+ 2088  uname -a
+ 2089  man unmae
+ 2090* 
+ 2091  uname -m
+ 2092  ls -l -i -s
+ 2093  alias list="ls -i -l -s"
+ 2094  list
+ 2095  unalias list
+ 2096  list
+ 2097  which ls
+ 2098  history
+ 2099  history 100
+kiran@kiran:~/Desktop/DAC-OS$ history -n 100
+kiran@kiran:~/Desktop/DAC-OS$ sleep 5
+kiran@kiran:~/Desktop/DAC-OS$ df
+Filesystem        1K-blocks     Used Available Use% Mounted on
+udev                1433388        0   1433388   0% /dev
+tmpfs                296612     1704    294908   1% /run
+/dev/sda5          50771456 18000496  30159504  38% /
+tmpfs               1483052        0   1483052   0% /dev/shm
+tmpfs                  5120        4      5116   1% /run/lock
+tmpfs               1483052        0   1483052   0% /sys/fs/cgroup
+/dev/loop0              128      128         0 100% /snap/bare/5
+/dev/loop2            65408    65408         0 100% /snap/core20/2599
+/dev/loop3            65408    65408         0 100% /snap/core20/2501
+/dev/loop1           337408   337408         0 100% /snap/code/205
+/dev/loop4           528640   528640         0 100% /snap/gnome-42-2204/226
+/dev/loop7            75776    75776         0 100% /snap/core22/2133
+/dev/loop8           354688   354688         0 100% /snap/gnome-3-38-2004/119
+/dev/loop9           528512   528512         0 100% /snap/gnome-42-2204/202
+/dev/loop5            75776    75776         0 100% /snap/core22/2139
+/dev/loop11          144000   144000         0 100% /snap/docker/3265
+/dev/loop6           358144   358144         0 100% /snap/gnome-3-38-2004/143
+/dev/loop10          338176   338176         0 100% /snap/code/210
+/dev/loop15           52224    52224         0 100% /snap/snapd/25577
+/dev/loop14           52096    52096         0 100% /snap/snapd/25202
+/dev/loop13           12544    12544         0 100% /snap/snap-store/1216
+/dev/loop12           93952    93952         0 100% /snap/gtk-common-themes/1535
+/dev/loop16           13312    13312         0 100% /snap/snap-store/1113
+/dev/sda1            523248        4    523244   1% /boot/efi
+share_data_ubunto 132524028 80663012  51861016  61% /media/sf_share_data_ubunto
+tmpfs                296608       20    296588   1% /run/user/126
+tmpfs                296608       40    296568   1% /run/user/1000
+kiran@kiran:~/Desktop/DAC-OS$ man df
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ cat < fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ ls /dev
+autofs           input         null      tty10  tty35  tty6       ttyS25     vcs6
+block            kmsg          nvram     tty11  tty36  tty60      ttyS26     vcsa
+bsg              log           port      tty12  tty37  tty61      ttyS27     vcsa1
+btrfs-control    loop0         ppp       tty13  tty38  tty62      ttyS28     vcsa2
+bus              loop1         psaux     tty14  tty39  tty63      ttyS29     vcsa3
+cdrom            loop10        ptmx      tty15  tty4   tty7       ttyS3      vcsa4
+char             loop11        pts       tty16  tty40  tty8       ttyS30     vcsa5
+console          loop12        random    tty17  tty41  tty9       ttyS31     vcsa6
+core             loop13        rfkill    tty18  tty42  ttyprintk  ttyS4      vcsu
+cpu              loop14        rtc       tty19  tty43  ttyS0      ttyS5      vcsu1
+cpu_dma_latency  loop15        rtc0      tty2   tty44  ttyS1      ttyS6      vcsu2
+cuse             loop16        sda       tty20  tty45  ttyS10     ttyS7      vcsu3
+disk             loop17        sda1      tty21  tty46  ttyS11     ttyS8      vcsu4
+dma_heap         loop2         sda2      tty22  tty47  ttyS12     ttyS9      vcsu5
+dri              loop3         sda5      tty23  tty48  ttyS13     udmabuf    vcsu6
+dvd              loop4         sg0       tty24  tty49  ttyS14     uhid       vfio
+ecryptfs         loop5         sg1       tty25  tty5   ttyS15     uinput     vga_arbiter
+fb0              loop6         shm       tty26  tty50  ttyS16     urandom    vhci
+fd               loop7         snapshot  tty27  tty51  ttyS17     userio     vhost-net
+full             loop8         snd       tty28  tty52  ttyS18     vboxguest  vhost-vsock
+fuse             loop9         sr0       tty29  tty53  ttyS19     vboxuser   zero
+hidraw0          loop-control  stderr    tty3   tty54  ttyS2      vcs        zfs
+hpet             mapper        stdin     tty30  tty55  ttyS20     vcs1
+hugepages        mcelog        stdout    tty31  tty56  ttyS21     vcs2
+hwrng            mem           tty       tty32  tty57  ttyS22     vcs3
+i2c-0            mqueue        tty0      tty33  tty58  ttyS23     vcs4
+initctl          net           tty1      tty34  tty59  ttyS24     vcs5
+kiran@kiran:~/Desktop/DAC-OS$ cat < fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ cat 
+one
+one
+two
+two
+thrre
+thrre
+zzz
+zzz
+asdfg
+asdfg
+kiran@kiran:~/Desktop/DAC-OS$ cat > out.txt
+one
+two
+three
+kiran@kiran:~/Desktop/DAC-OS$ cat out.txt 
+one
+two
+three
+kiran@kiran:~/Desktop/DAC-OS$ 
+
+
+kiran@kiran:~/Desktop/DAC-OS$ ls -l
+total 16
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran   14 Oct 25 11:13 out.txt
+kiran@kiran:~/Desktop/DAC-OS$ ls -msr
+total 16
+4 out.txt, 4 msg.txt, 4 grep, 4 fruits.txt, 0 file1
+kiran@kiran:~/Desktop/DAC-OS$ ls -xyz
+ls: invalid option -- 'y'
+Try 'ls --help' for more information.
+kiran@kiran:~/Desktop/DAC-OS$ ls -xyz 
+ls: invalid option -- 'y'
+Try 'ls --help' for more information.
+kiran@kiran:~/Desktop/DAC-OS$ ls -xyz 2> err.txt
+kiran@kiran:~/Desktop/DAC-OS$ cat err.txt 
+ls: invalid option -- 'y'
+Try 'ls --help' for more information.
+kiran@kiran:~/Desktop/DAC-OS$ ls -l 2> err.txt
+total 16
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 11:20 err.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran   14 Oct 25 11:13 out.txt
+kiran@kiran:~/Desktop/DAC-OS$ ls -l > out.txt 2> err.txt
+kiran@kiran:~/Desktop/DAC-OS$ cat out.txt 
+total 12
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 11:21 err.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 11:21 out.txt
+kiran@kiran:~/Desktop/DAC-OS$ ls -xyz > out.txt 2> err.txt
+kiran@kiran:~/Desktop/DAC-OS$ cat out.txt 
+kiran@kiran:~/Desktop/DAC-OS$ cat err.txt 
+ls: invalid option -- 'y'
+Try 'ls --help' for more information.
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ ls
+err.txt  file1  fruits.txt  grep  msg.txt  out.txt
+kiran@kiran:~/Desktop/DAC-OS$ ls | wc
+      6       6      46
+kiran@kiran:~/Desktop/DAC-OS$ ls | wc > out.txt
+kiran@kiran:~/Desktop/DAC-OS$ cat out.txt 
+      6       6      46
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt | sort
+10
+13
+14
+15
+apple
+apple
+banana
+chiku
+grapes
+Mango
+one
+orange
+peru
+peru
+pineapple
+straberry
+sunbeam
+sunbeam
+kiran@kiran:~/Desktop/DAC-OS$ head -n 8 fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ head -n 7 fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+kiran@kiran:~/Desktop/DAC-OS$ head -n 7 fruits.txt | tail -n  4
+pineapple
+straberry
+apple
+peru
+kiran@kiran:~/Desktop/DAC-OS$ ls -l
+total 20
+-rw-rw-r-- 1 kiran kiran   64 Oct 25 11:21 err.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran   24 Oct 25 11:31 out.txt
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ echo "hello world"
+hello world
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1
+DAC
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1,2
+DAC DBDA
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1,2,3
+DAC DBDA DMC
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1,2,3,4
+DAC DBDA DMC DESD
+kiran@kiran:~/Desktop/DAC-OS$ echo "DAC DBDA DMC DESD" | cut -d " " -f1,4
+DAC DESD
+kiran@kiran:~/Desktop/DAC-OS$ ls -l | cut -d " " -f1
+total
+-rw-rw-r--
+-rw-rw-r--
+-rw-rw-r--
+drwxrwxr-x
+-rwxrwxrwx
+-rw-rw-r--
+kiran@kiran:~/Desktop/DAC-OS$ cat > india.csv
+15 virat 150
+10 rohit 100       
+20 jassi 65
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ cat india.csv 
+15 virat 150
+10 rohit 100
+20 jassi 65
+kiran@kiran:~/Desktop/DAC-OS$ cat < india.csv | cut -d " " -f1
+15
+10
+20
+kiran@kiran:~/Desktop/DAC-OS$ cat < india.csv | cut -d " " -f1 | sort -n
+10
+15
+20
+kiran@kiran:~/Desktop/DAC-OS$ cat < india.csv | cut -d " " -f2 | sort 
+jassi
+rohit
+virat
+kiran@kiran:~/Desktop/DAC-OS$ cat < india.csv | cut -d " " -f2 
+virat
+rohit
+jassi
+kiran@kiran:~/Desktop/DAC-OS$ ls -l | cut -c " " -f1
+cut: only one type of list may be specified
+Try 'cut --help' for more information.
+kiran@kiran:~/Desktop/DAC-OS$ ls -l | cut -c 4
+a
+-
+-
+-
+x
+-
+x
+-
+kiran@kiran:~/Desktop/DAC-OS$ ls -l
+total 24
+-rw-rw-r-- 1 kiran kiran   64 Oct 25 11:21 err.txt
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+-rw-rw-r-- 1 kiran kiran  107 Oct 25 10:35 fruits.txt
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+-rw-rw-r-- 1 kiran kiran   38 Oct 25 11:41 india.csv
+-rwxrwxrwx 1 kiran root    20 Oct 25 08:30 msg.txt
+-rw-rw-r-- 1 kiran kiran   24 Oct 25 11:31 out.txt
+kiran@kiran:~/Desktop/DAC-OS$ 
+kiran@kiran:~/Desktop/DAC-OS$ echo "linux" | tr 'l' 'L'
+Linux
+kiran@kiran:~/Desktop/DAC-OS$ echo "linux" | tr 'a-z' 'A-Z'
+LINUX
+kiran@kiran:~/Desktop/DAC-OS$ echo "ABCDEF" | tr 'A-Z' 'a-z'
+abcdef
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt 
+grapes
+orange
+peru
+pineapple
+straberry
+apple
+peru
+apple
+chiku
+banana
+15
+14
+13
+10
+Mango
+sunbeam
+sunbeam
+one
+kiran@kiran:~/Desktop/DAC-OS$ cat fruits.txt | tr "a-z" "A-Z"
+GRAPES
+ORANGE
+PERU
+PINEAPPLE
+STRABERRY
+APPLE
+PERU
+APPLE
+CHIKU
+BANANA
+15
+14
+13
+10
+MANGO
+SUNBEAM
+SUNBEAM
+ONE
+kiran@kiran:~/Desktop/DAC-OS$ ls -l
+kiran@kiran:~/Desktop/DAC-OS$ echo "aaabcd  aa  bsaa" | tr -s 'a'
+abcd  a  bsa
+kiran@kiran:~/Desktop/DAC-OS$ echo "aaabcd  aa  bsaa" | tr -s ' '
+aaabcd aa bsaa
+kiran@kiran:~/Desktop/DAC-OS$ echo "aaabcd  aa  bsaa" | tr -d 'a'
+bcd    bs
+kiran@kiran:~/Desktop/DAC-OS$ echo "aaabcd  aa  bsaa" | tr -d 'a' | tr -s " "
+bcd bs
+kiran@kiran:~/Desktop/DAC-OS$ man history
+kiran@kiran:~/Desktop/DAC-OS$ 
+
+
+
+cat > taste.txt
+grep "cake" taste.txt 
+grep "good" taste.txt 
+grep "is" taste.txt 
+grep -n "is" taste.txt 
+grep -c "is" taste.txt 
+grep -v "is" taste.txt 
+grep "is" taste.txt 
+grep -w "is" taste.txt 
+grep "Is" taste.txt 
+grep -i "Is" taste.txt 
+grep "is" taste.txt 
+grep "^is" taste.txt 
+grep "is$" taste.txt 
+grep "^is$" taste.txt 
+cat > select.txt
+cat select.txt 
+grep "dc" select.txt 
+grep "dac" select.txt 
+grep "dec" select.txt 
+grep "doc" select.txt 
+grep "d[aeo]c" select.txt 
+grep "d[^aeo]c" select.txt 
+grep "d[]c" select.txt 
+grep "d.c" select.txt 
+grep "d*c" select.txt 
+grep "d\*c" select.txt 
+grep "d[*]c" select.txt 
+grep -F "d*c" select.txt 
+fgrep "d*c" select.txt 
+cat > repeat.txt
+grep "dc" repeat.txt 
+grep "dac" repeat.txt 
+grep "da*c" repeat.txt 
+grep "da?c" repeat.txt 
+grep -E "da?c" repeat.txt 
+egrep "da?c" repeat.txt 
+egrep "da+c" repeat.txt 
+egrep "da{3}c" repeat.txt 
+egrep "da{6}c" repeat.txt 
+egrep "da{3,6}c" repeat.txt 
+egrep "da{,6}c" repeat.txt 
+egrep "da{3,}c" repeat.txt 
+egrep "daac" repeat.txt 
+egrep "d[aa]c" repeat.txt 
+egrep "d(aa)c" repeat.txt 
+egrep "d[aa]{2}c" repeat.txt 
+egrep "d(aa){2}c" repeat.txt 
+grep "cake" taste.txt 
+grep "good" taste.txt 
+grep "cake|good" taste.txt 
+egrep "cake|good" taste.txt 
+egrep "(cake|good)" taste.txt 
+egrep "cake|goood" taste.txt 
+
+

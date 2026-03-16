@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        "use strict"
+
+        function f1(n1, n2) {
+            console.log('value of n1 - ' + n1 + ", type of n1 - " + typeof (n1))
+            console.log('value of n2 - ' + n2 + ", type of n2 - " + typeof (n2))
+        }
+
+        f1() // undefined, undefined
+        f1(10, 20) // number,number
+        f1(10, 'sunbeam') // number, string
+        f1(true, null) // boolean, object
+        f1(false) // boolean , undefined
+
+
+
+    </script>
+</body>
+
+</html>

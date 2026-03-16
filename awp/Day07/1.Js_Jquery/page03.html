@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JQuery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .container {
+            width: 50%;
+        }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-floating mb-3 mt-2">
+            <input type="text" class="form-control" id="inputName" placeholder="Product name">
+            <label for="inputName">Product Name</label>
+        </div>
+        <div class="form-floating">
+            <input type="number" class="form-control" id="inputPrice" placeholder="Product Price">
+            <label for="inputPrice">Product Price</label>
+        </div>
+        <div class="mt-2">
+            <button onclick="addProduct()" class="btn btn-primary">Save</button>
+        </div>
+        <hr>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+
+        </table>
+    </div>
+    <script>
+        let generateProductId = 0
+
+        function addProduct() {
+            //const name = $('#inputName').val()
+            //console.log(name)
+
+            const row = `<tr>
+                    <td>${++generateProductId}</td>
+                    <td>${$('#inputName').val()}</td>
+                    <td>${$('#inputPrice').val()}</td>
+                </tr>`
+
+            $('#tbody').append(row)
+
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+Pre requisites to Web programming in Java
+
+
+1. Please read -
+
+web basics\HTTP_basics.txt"
+"web basics\web_server_basics.txt"
+"web basics\response content type.txt"
+
+2. Important core java topics to revise
+
+2.1 Collection framework - ArrayList & HashMap
+2.2 Exception handling with custom exceptions
+2.3 Synchronization in threads (synchronized blocks)
+2.4 try-with-resources
+2.5 JDBC CRUD with Layers (DAO,DBUtils,Entities)
+
+
+
+

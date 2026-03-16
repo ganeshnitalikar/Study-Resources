@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script>
+      // get root element
+      const root = document.getElementById('root')
+
+      // create required element(s)
+      const h1 = React.createElement('h1', {}, 'this is a header1')
+      const h2 = React.createElement('h2', {}, 'this is a header2')
+      const h3 = React.createElement('h3', {}, 'this is a header3')
+
+      // render the elements by using an array of elements
+      ReactDOM.createRoot(root).render([h1, h2, h3])
+    </script>
+  </body>
+</html>

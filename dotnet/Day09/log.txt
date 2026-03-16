@@ -1,0 +1,72 @@
+Logged at 12/31/2025 1:07:35 PM:  Calling /
+-----------------------------------------
+Logged at 12/31/2025 1:07:36 PM:  Called /
+-----------------------------------------
+Logged at 12/31/2025 1:07:36 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:36 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:39 PM:  Calling /Home/Create
+-----------------------------------------
+Logged at 12/31/2025 1:07:39 PM:  Called /Home/Create
+-----------------------------------------
+Logged at 12/31/2025 1:07:39 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:39 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:45 PM:  Calling /Home/AfterCreate
+-----------------------------------------
+Logged at 12/31/2025 1:07:45 PM:  Called /Home/AfterCreate
+-----------------------------------------
+Logged at 12/31/2025 1:07:45 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:45 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:45 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 12/31/2025 1:07:45 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 12/31/2025 1:07:45 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:45 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:49 PM:  Calling /Home/Edit/5
+-----------------------------------------
+Logged at 12/31/2025 1:07:49 PM:  Called /Home/Edit/5
+-----------------------------------------
+Logged at 12/31/2025 1:07:49 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:49 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:54 PM:  Calling /Home/AfterEdit
+-----------------------------------------
+Logged at 12/31/2025 1:07:54 PM:  Called /Home/AfterEdit
+-----------------------------------------
+Logged at 12/31/2025 1:07:54 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:54 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:54 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 12/31/2025 1:07:54 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 12/31/2025 1:07:54 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:54 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:56 PM:  Calling /Home/Delete/8
+-----------------------------------------
+Logged at 12/31/2025 1:07:56 PM:  Called /Home/Delete/8
+-----------------------------------------
+Logged at 12/31/2025 1:07:56 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:56 PM:  OnResultExecuted is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:56 PM:  Calling /Home/Index
+-----------------------------------------
+Logged at 12/31/2025 1:07:56 PM:  Called /Home/Index
+-----------------------------------------
+Logged at 12/31/2025 1:07:56 PM:  OnResultExecuting is getting called.
+-----------------------------------------
+Logged at 12/31/2025 1:07:56 PM:  OnResultExecuted is getting called.
+-----------------------------------------

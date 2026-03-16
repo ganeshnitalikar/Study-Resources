@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const cdacCourses = ['PG-DAC', 'PG-DMC', 'PG-DBDA', 'PG-DESD', 'PG-DITISS']
+        const modularCourses = ['Precat', 'Java', 'DSA', 'Spark']
+
+        console.log(cdacCourses)
+        console.log(modularCourses)
+
+        // const sunbeamCourses = [cdacCourses, modularCourses] // creates a 2D array
+
+        //const sunbeamCourses = []
+        // cdacCourses.forEach(e => sunbeamCourses.push(e))
+        // modularCourses.forEach(e => sunbeamCourses.push(e))
+
+        // spreadOperator
+        const sunbeamCourses = [...cdacCourses, ...modularCourses]
+
+        console.log(sunbeamCourses)
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Anil",
+        "salary": 10000,
+        "mobile": "9876543210"
+    },
+    {
+        "id": 2,
+        "name": "Mukesh",
+        "salary": 20000,
+        "mobile": "8976543210"
+    },
+    {
+        "id": 3,
+        "name": "Ramesh",
+        "salary": 30000,
+        "mobile": "7896543210"
+    },
+    {
+        "id": 4,
+        "name": "Suresh",
+        "salary": 40000,
+        "mobile": "8796543210"
+    },
+    {
+        "id": 5,
+        "name": "Ram",
+        "salary": 50000,
+        "mobile": "7986543210"
+    }
+]

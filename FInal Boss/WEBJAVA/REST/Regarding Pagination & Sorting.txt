@@ -1,0 +1,40 @@
+Regarding Pagination & Sorting
+
+Eg. Send paginated user records , sorted by reg amount to the front end
+
+Dev Steps
+1. Accept page number , size , sorting field from client as request parameters.
+ - @RequestParam with defaultValue
+
+2. Send these details from controller -> service layer
+
+3. In Service Layer
+ 3.1 Create a PageRequest instance
+API 
+o.s.data.domain.Pageable - Root interface.
+
+3.2 Implemented by PageRequest class.
+API
+public static PageRequest of(int pageNumber,int pageSize)
+Creates a new unsorted PageRequest.
+
+3.3 public static PageRequest of(int pageNumber,int pageSize,Sort sort)
+Creates a new PageRequest with sort parameters applied.
+Eg.  Pageable pageable = PageRequest.of(page, size, Sort.by(sortProperty).ascending());
+
+3.4 public static PageRequest of(int pageNumber, int pageSize,Sort.Direction direction,String... properties)
+
+4. Use Inherited method of JpaRepository
+Page<T> findAll(Pageable pageable)
+Returns a Page of entities specified by Pageable object.
+
+5. Send this Page from Service to Controller
+
+
+ Page<T> class API 
+ - Contains the requested list of entities along with additional metadata 
+getContent(): Get the list of items for the current page.
+getTotalPages(): Get the total number of pages.
+getTotalElements(): Get the total number of elements across all pages.
+isFirst(): Check if it is the first page.
+isLast(): Check if it is the last page. 

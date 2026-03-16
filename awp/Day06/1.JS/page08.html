@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function add(n1, n2) {
+            // console.log('Addition - ' + (n1 + n2))
+            console.log(`Addition - ${n1 + n2}`)
+        }
+        function sub(n1, n2) {
+            console.log(`Substraction - ${n1 - n2}`)
+        }
+
+        const arr = [add, sub,
+            function (n1, n2) {
+                console.log(`Multiplication - ${n1 * n2}`)
+            },
+            (n1, n2) => console.log(`Division - ${n1 / n2}`)
+        ]
+
+        console.log(arr)
+
+        console.log(add)
+        add(10, 20)
+        console.log(arr[0])
+        arr[0](10, 20)
+
+        arr[2](7, 5)
+        arr[3](10, 2)
+    </script>
+</body>
+
+</html>

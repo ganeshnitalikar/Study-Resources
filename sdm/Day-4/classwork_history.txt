@@ -1,0 +1,11 @@
+tty
+whoami
+who
+w
+ps
+ps -e
+ps -e -o pid,ppid,cmd
+top
+uname
+uname -r
+uname -a

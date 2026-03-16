@@ -1,0 +1,142 @@
+1. Revise Spring Data JPA
+
+2. Spring Data JPA Links (Bookmark them!)
+	API Docs : 
+https://docs.spring.io/spring-data/data-jpa/docs/current/api/
+
+3. Ref docs : 
+https://docs.spring.io/spring-data/jpa/docs/current-SNAPSHOT/reference/html/#reference
+
+4. Spring Data JPA Practice (solve them in the lab for project practice)
+4.1 User sign in
+i/p - email , password
+
+4.2 List all users born between date range and of specified role , sorted as per reg amount , desc
+List<User> findByDobBetweenAndRoleOrderByRegAmountDesc(LocalDate start,LocalDate end,UserRole role);
+
+(Equivalent JPQL - SELECT u FROM User u
+WHERE u.dob BETWEEN :start AND :end
+  AND u.role = :role
+ORDER BY u.regAmount DESC)
+
+4.3 User sign up
+Use inherited API - save
+ 
+4.4 Get the user paying max reg amount
+Optional<User> findFirstByOrderByRegAmountDesc();
+First can be replaced by Top
+
+4.5 Find the user with the highest age
+Optional<User> findTopByOrderByAgeDesc();
+
+4.6 Oldest emp in a department (Emp *---->1 Department)
+Optional<Emp> findTopByMyDepartmentNameOrderByAgeDesc(String deptName)
+
+4.7  Delete Product category by name(given name-unique)
+    void deleteByName(String name);
+
+
+Delete product from specified category name
+int | long | void  deleteByMyCategoryName(String catName)
+
+
+
+4.8   void deleteByCategoryId(Long categoryId);
+  OR
+long deleteByCategoryId(Long categoryId);
+
+
+4.9 Count no of products in specified category
+    long countByCategoryName(String categoryName);
+ 
+4.10 
+List<User> findTop10ByLastnameOrderBySubscriptionAmountDesc(String lastName)
+
+4.11 
+List<User> findByEmailContainingAndRole(String searchKey, UserRole role);
+Equivalent JPQL - SELECT u FROM User u
+WHERE u.email LIKE %:searchKey%
+  AND u.role = :role
+
+4.12 Some more examples
+deleteById, deleteByEmail ,deleteByRole - valid 
+findByLastNameContaining - valid (like %last_name %)
+existsByPhone - valid
+countByStatus   - valid
+updateBy - invalid 
+Instead either  use 
+For bulk updates - 
+@Modifying @Query ("update User u set u.regAmount=u.regAmount - :amt where u.role=:role")
+int applyDiscount(@Param("amt") int amount, @Param("role") UserRole role);
+
+OR for single updation 
+select + update 
+
+
+
+4.13 
+
+increment reg amount by specified % for users under specified role
+- @Modifying
+@Query("update User u  set u.regAmount=u.regAmount+(u.regAmount*:rate)/100 where u.role=:role")
+int updateRegAmount(double rate,UserRole role)
+
+4.14  List users born between specified dates under specified role
+Derived query
+List<User> findByDobBetweenAndRole(LocalDate start,LocalDate end, UserRole role);
+
+4.15 Cancel all scheduled appointments of specific doctor for specific date.
+Eg. PATCH /appointments/cancel?doctorId=12&date=2025-11-20
+AppointmentRepo
+@Modifying
+@Query("update Appointment a set a.status=com.healthcare.entities.Status.CANCELLED where a.myDoctor.id=:id and date(a.appointmentDateTime)=:date)
+int cancelDoctorsAppointments(@Param("id") Long docId,@Param("date") LocalDate date);
+
+4.16. Find all appointments between given date/times
+- AppointmentController 
+i/p - begin datetime & end datetime 
+Eg - GET /appointments?start=2025-11-05T09:00:00&end=2025-11-10T18:00:00
+Hint - @DateTimeFormat(iso = DateTimeFormat.ISO.DATE_TIME)
+
+4.17 Find all diagnostic tests prescribed to a patient
+i/p - patient id
+//Hint - Patient *--->* diagnosticTests : DiagTest
+In PatientRepo
+- 
+In PatientService - Set |List dto
+-@Service @Transactional
+Patient patient=patientRepo.findById orElseThrow(...);
+return patient.getDiagnosticTests() //Set<Entity>
+.stream() //Stream<Entity>
+.map(entity -> modelMapper.map(entity,dto.class)) //Stream<DTO>
+.toSet(); //Set <DTO>
+
+OR 
+
+Custom query - Find all diagnostic tests prescribed to a patient
+@Query("select t from Patient p join p.diagnosticTests t where p.id=:pid")
+Set<DiagTest> getDiagnosticTestsForPatient(@Param ("pid")Long patientId))
+
+
+
+4.18. Find all patients who have taken a specific diagnostic test
+i/p -test name
+Which Repo ?
+ - PatientRepo
+Which Query ?
+@Query("select p from Patient p join p.diagnosticTests  t where t.name=:nm")
+List<Patient> listPatientsByDiagTest(@Param("nm") String testName);
+
+
+4.19 Add a  diagnostic test  , for specified patient
+i/p payload - 
+{
+ "patientId" : 10,
+ "testName" : "MRI"
+}
+These are done through  methods rather than direct repository queries:
+In Service Layer 
+patient.getDiagnosticTests().add(test);
+patientRepo.save(patient);
+
+

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+
+    <style>
+      .red-element {
+        color: red;
+        font-family: arial;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // get root element object
+      const root = document.getElementById('root')
+
+      // create an element to render
+      const element = React.createElement(
+        'h2',
+        { className: 'red-element' }, // set the class red-element
+        'welcome to react'
+      )
+
+      // render the h2 element
+      ReactDOM.createRoot(root).render(element)
+    </script>
+  </body>
+</html>

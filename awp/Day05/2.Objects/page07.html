@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Constructor Function
+        function Person(name, age) {
+            this.name = name
+            this.age = age
+            // Incorrect way as it adds the property to ever single object
+            //this.displayPerson = displayPerson
+        }
+
+        Person.prototype.displayPerson = displayPerson
+
+        function displayPerson() {
+            console.log('Name - ' + this.name)
+            console.log('Age - ' + this.age)
+        }
+
+        const p1 = new Person('anil', 35)
+        const p2 = new Person('Mukesh', 40)
+        const p3 = new Person('Ramesh', 45)
+        const p4 = new Person('Suresh', 50)
+
+        console.log(p1)
+        console.log(p2)
+        console.log(p3)
+        console.log(p4)
+
+        p1.displayPerson()
+        p2.displayPerson()
+        p3.displayPerson()
+        p4.displayPerson()
+
+        console.log(p1.toString())
+
+
+
+    </script>
+</body>
+
+</html>

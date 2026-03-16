@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+</head>
+<body class="container">
+    <img  src="~/css/logo.jpg" style="height: 100px; width: 100px"/>
+    <hr />
+    <a href="/Home/Index">Home</a> | 
+    <a href="/Home/About">About</a> |
+    <a href="/Home/Contact">Contact</a> |
+    <a href="/Login/SignIn">Sign In</a> |
+    <hr />
+    <div class="row">
+        @RenderBody()
+    </div>
+    <hr />
+    <center>
+        <h5>Developed by PGDAC Students.2025</h5>
+        <hr />
+        @RenderSection("SocialMediaLinks", false)
+    </center>
+</body>
+</html>

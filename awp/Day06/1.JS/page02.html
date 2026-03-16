@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        class Person {
+            constructor(name, mobile) {
+                this.name = name;
+                this.mobile = mobile;
+            }
+
+            display() {
+                console.log('Name - ' + this.name)
+                console.log('Mobile - ' + this.mobile)
+            }
+        }
+
+        class Employee extends Person {
+            constructor(id, name, mobile, salary) {
+                super(name, mobile) // super should be the first statement in the ctor body
+                this.id = id
+                this.salary = salary
+            }
+            display() {
+                console.log('Empid - ' + this.id)
+                console.log('Salary - ' + this.salary)
+                super.display()
+            }
+        }
+
+        const p1 = new Person('Anil', '9876543210')
+        p1.display()
+        const e1 = new Employee(1, 'Mukesh', '8976543210', 10000)
+        console.log(e1)
+        e1.display()
+    </script>
+</body>
+
+</html>

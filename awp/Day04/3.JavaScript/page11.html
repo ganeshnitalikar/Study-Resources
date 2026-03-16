@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function add(n1, n2) {
+            const res = n1 + n2
+            console.log('Addition - ' + res)
+        }
+
+        let myadd = add // function alias
+
+        add(10, 20)
+        console.log('value in add - ' + add) // display function defination
+        console.log('Type of add - ' + typeof (add)) // function
+
+        console.log('value in myadd - ' + myadd) // display function defination
+        console.log('Type of myadd - ' + typeof (myadd))
+        myadd(30, 40)
+    </script>
+</body>
+
+</html>

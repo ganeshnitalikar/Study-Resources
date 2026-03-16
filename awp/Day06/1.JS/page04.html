@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+
+<body>
+    <script>
+        const arr1 = [10, 20, 30, 40, 50];
+
+        // for-loop
+        console.log('using for-loop ->')
+        for (let i = 0; i < arr1.length; i++) {
+            const e = arr1[i]
+            console.log('element - ' + e)
+        }
+        // for-of
+        console.log('using for-of ->')
+        for (e of arr1)
+            console.log('element - ' + e)
+
+        // for-in
+        console.log('using for-in -> ')
+        for (i in arr1)
+            console.log('element - ' + arr1[i])
+
+
+    </script>
+</body>
+
+</html>

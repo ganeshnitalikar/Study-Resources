@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+      // person object
+      const person = {
+        name: 'person2',
+        address: 'mumbai',
+        email: 'person2@test.com',
+      }
+
+      // this function is NOT a component
+      function square(number) {
+        return number ** 2
+      }
+
+      // functional component
+      function Person() {
+        return (
+          <div>
+            <h2>Person Information</h2>
+            <div>Name: {person['name']}</div>
+            <div>Address: {person['address']}</div>
+            <div>Email: {person.email}</div>
+          </div>
+        )
+      }
+
+      function Computer() {
+        return (
+          <div>
+            <h2>Computer Information</h2>
+            <div>Model: {computer['model']}</div>
+            <div>Company: {computer['company']}</div>
+            <div>Price: {computer.price}</div>
+            <div>CPU: {computer.configuration.cpu}</div>
+            <div>RAM: {computer.configuration.ram}</div>
+            <div>Storage: {computer.configuration.storage}</div>
+          </div>
+        )
+      }
+
+      // get root element
+      const root = document.getElementById('root')
+
+      // computer object
+      const computer = {
+        model: 'MacBook Pro',
+        company: 'Apple',
+        price: 280000,
+        configuration: {
+          cpu: 'M2 Pro',
+          ram: '16GB',
+          storage: '1TB',
+        },
+      }
+
+      const div = (
+        <div>
+          {/*Person()*/}
+          <Person />
+          <hr />
+
+          {/*Computer()*/}
+          <Computer />
+          <hr />
+        </div>
+      )
+
+      // render the element
+      ReactDOM.createRoot(root).render(div)
+    </script>
+  </body>
+</html>

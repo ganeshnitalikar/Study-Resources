@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ajax-JS(XHR)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+    <div class="container">
+        <button class="btn btn-primary" onclick="getUsers()">Get Users</button>
+        <hr>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Email</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
+    </div>
+    <script>
+        function getUsers() {
+            // const arr = [{ id: 1, name: 'Anil' }]
+            // console.log(arr)
+            const tbody = document.getElementById('tbody')
+
+            //XHR
+            // create the object of an XHR to fetch the data from the server
+            const xhr = new XMLHttpRequest()
+
+            // configure the xhr object for sending the request
+            xhr.open("GET", "https://reqres.in/api/users")
+
+            // Add this api key in the request header to get the data for free
+            xhr.setRequestHeader("x-api-key", "reqres-free-v1")
+
+            console.log('Ready state after open - ' + xhr.readyState)
+
+
+            // send the request to the server
+            xhr.send()
+
+            // This is a call back function that is called when server sends the response
+            xhr.onreadystatechange = () => {
+                console.log('Ready state changed - ' + xhr.readyState)
+                console.log('Status - ' + xhr.status)
+                if (xhr.readyState == 4 && xhr.status == 200) {
+                    const response = xhr.response // data is given in the form of String
+                    console.log(response)
+                    // convert the string data back to JSON form
+                    const data = JSON.parse(response)
+                    console.log(data)
+                    const emps = data.data
+                    for (e of emps) {
+                        const row = `<tr>
+                            <td>${e.id}</td>
+                            <td>${e.email}</td>
+                            <td>${e['first_name']}</td>
+                            <td>${e['last_name']}</td>
+                            </tr>`
+                        tbody.innerHTML += row
+                    }
+                }
+            }
+
+            // readystate
+            // 1. xhr object is configured
+            // 2. request is received by the server
+            // 3. server is processing the request
+            // 4. server has finished the processing of the request
+        }
+    </script>
+</body>
+
+</html>

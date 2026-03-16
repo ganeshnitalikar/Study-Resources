@@ -1,0 +1,652 @@
+Day 1
+1. Today's work
+
+Everyone MUST 
+- create 2 servlets
+- first one deploy using xml tags
+- second deploy with annotation
+- first one - lazy
+- second one - eager.
+
+Web development Steps
+1. Download , extract , STS 4 .
+For Mac Users 
+- refer to "day1_data\day1_help\Adding Web developer tools in STS 4 for Mac Users.txt"
+Perform these steps.
+Then continue with remaining steps .
+2. Download & Extract Apache Tomcat Web server 
+- "web java prerequisites\Web Server n Jakarta EE docs\apache-tomcat-10.1.26.7z"
+- Save it under Study Materials | Software folder 
+- Add tomcat server to web java STS 4 workspace.
+How ? 
+
+Steps
+1. Change the perspective to Java EE
+ Window -> Perspective -> Change Perspective -> Other -> Java EE
+2. Choose Servers
+ - It will show you - NO servers
+3. Click on the link
+ - Choose Apache vendor & select Apache Tomcat 10.1
+4. Next -> Browse & Choose Tomcat Installation directory (Tomcat Home)
+5. Confirm JRE - JDK 21
+6. Finish
+7. Choose Apache Tomcat & start it. 
+8. Launch Server console & see if Tomcat is up & running.
+9. Create a dynamic web project ,to deploy monolithic web app (server side will render the view :HTTP  response content type : text/html)
+10. Configure web.xml , with welcome file list.
+11. Add index.html : welcome page (home page) with welcome message
+
+12. Start Server side application
+Right click on web project -> Run as -> Servler side app -> choose server -> finish
+You can check the server console.
+
+IDE will automatically launch chrome (default web browser) & send a request to the web application.
+
+eg : 
+Request URL - http://localhost:8080/day1.1
+response  : index.html will be rendered.
+
+13. Create servlets & test.
+
+
+Day 2
+In the combined Lab 
+1. import day2.2 , in the workspace 
+ - as existing Java Project
+ - Edit DB password from DBUtils
+
+2. We will walk through the entire code & revise along with Inspect tools
+
+Mandatory Assignment 
+3. Solve 
+Refer to 
+- "day2_data\day2_help\HTML pages\calc.html
+
+Write a Calculator Servlet , to render the result of the specified operation.
+- Servlet should be deployed using annotation
+singleton & eager.
+
+4. Optional Assignment
+Involves Products & Categories tables in DB.
+index.html
+Add a form to accept the category name
+After submitting the form , 
+Display all product details from the selected category.
+
+Important Revision help
+"\day2_data\day2_help\sequence.txt"
+"day2_data\day2_help\diagrams\Servlet Life Cycle.png"
+"day2_data\day2_help\diagrams\servlet-jdbc-integration.png"
+"day2_data\day2_help\page navigation\page navigation summary.png"
+"day2_data\day2_help\state management techniques\cookie.png"
+
+
+
+Day 3
+
+1. import day3.1 , in the workspace 
+ - as existing Java Project
+ - Edit DB password from DBUtils
+
+2. Complete code walk through, 
+- from login to logout
+
+3. Later 
+-revise it on your own & ask questions tomorrow.
+
+4. Complete pending work.
+(Mandatory)
+
+5. Optional assignment I
+Add Cancel Link in Patient Dashoard page.
+- You should not be able to cancel today's appointments
+(Later appointments can be cancelled)
+- If valid 
+ - Simply change appointment status to CANCELLED (soft delete)
+- Redirect client to Patient Dashoard page, with suitable message(success | failed)
+
+6. Optional assignment II
+Redirect user to DoctorDashboard page - in case of ROLE_DOCTOR
+Display his/her Speciality & consultation fees
+Render list of upcoming appointments.
+Add Completed link , so that doctor will be able to mark the appointment "COMPLETED" , after it's done.
+Add Logout link , to log out user.
+
+
+
+
+
+Day 4
+Revise First
+1. import day4.1 
+- Healthcare case study (Patient view)
+ - added cancel appointment feature
+
+2. import day4.2 
+-Revise 
+- DB independent web application using ServletConfig
+Refer 
+web.xml
+DBUtils
+UserDaoImpl
+AuthenticationServlet
+
+3. IMPORTANT
+import day4.3 
+-To Revise 
+-Request Dispatching
+ - forward
+ - include
+
+4. import day4.4 
+- It's complete Healthcare case study  . with more details.
+-To Revise
+- Web application event listener
+- Confirmation of thread pool based concurrency
+
+Solve Mandatory Assignment
+1. Solve 
+Refer to 
+- "day2_data\day2_help\HTML pages\calc.html
+
+Write a Calculator Servlet , to only COMPUTE  the result of the specified operation.
+Store - operands(numbers), operation & result in to java object (Hint - attribute) 
+Then forward the client to DisplayServlet & render result.
+
+2. After understanding forward , replace forward by include 
+- Spot the differences.
+
+
+
+Day 5
+
+1. import day5_jsp , in your workspace.
+We will revise basic JSP syntax
+- scripting elements 
+- page directive
+
+2. Solve JSP assignment
+"day5_data\JSP basic assignment.png"
+
+
+Day 6
+
+Mandatory work 
+
+1. Download & extract 
+"Template Projects\hibernate_template.7z"
+1.1 import "hibernate_template" as existing Maven Project in your workspace.
+
+Steps
+From STS4 IDE
+ File - import - Maven -Existing Maven Project - Browse -
+template projects\hibernate_template
+Finish
+
+Refer - "day6_data\day6_help\hibernate help\screenshot-0.png"
+
+1.2 Force update the Maven , to download the dependencies. 
+
+Right click on the project - Maven - Update Project - select the check box 'Force Update'
+
+Refer - "day6_data\day6_help\hibernate help\screenshot-1.png"
+
+You need a stable net connection here to download dependencies.
+This will create Maven local repository folder (under user home /.m2) - 1st time only .
+It will download hibernate dependencies(hibernate JARs , mysql connector jar) and cache it under Maven local repository.
+Then onwards you don't need a net connection (till spring !)
+
+1.3 Right click on the project - Run As - Maven Build . 
+- Add goals as
+- clean compile
+Run .
+Refer to screenshot
+"day6_data\day6_help\hibernate help\screenshot-2.png"
+"day6_data\day6_help\hibernate help\screenshot-3.png"
+
+
+2. import day6.1 , to revise 
+- JSP basic assignment solution , with URL rewriting
+- JSP include directive
+- JSP forward & include actions
+
+3. import healthcare_mvc 
+- For custom implementation of MVC pattern
+(It's still incomplete)
+- Do refer to 
+login.jsp
+AuthenticationServlet
+
+Refer for CCEE
+"day6_data\day6_help\mvc-help\Regarding MVC.txt"
+"day6_data\day6_help\mvc-help\diagrams\MVC implementation flow.png"
+"day6_data\day6_help\mvc-help\diagrams\why mvc.png"
+
+4. Optional weekend assignment
+Complete fresh scenario
+Online Voting with Voter & Admin roles
+- Use Servlets.
+Refer to flow diagram
+"git\webjava\case study\voting.7z"
+I have also supplied 
+- SQL 
+Try it out !
+
+
+Day 7
+1. import hibernate_template in the workspace
+- Force Update Maven Project
+- Run as Mavem 
+ - Goals : clean compile
+
+2. Mandatory  assignment (best way to learn & underatand)
+
+Add Product details in DB (can be used later in eCommerce project)
+DB name - sunbeam_ecommerce
+Table name - products
+
+Typical product details -
+product id : Long (auto increment)
+name : string (unique) : varchar(50)
+product description : string : varchar(300)
+manufacture date : LocalDate
+price : double
+available quantity : int
+category : enum (STATIONARY,SHOES,GRAINS,OIL...)
+image : byte[]
+
+2.1 Test bootstrapping of hibernate
+2.2 Test automatic table creation
+2.3 Save product details.
+
+Revise
+3. import healthcare_mvc 
+ - Servlet , JDBC , JSP based healthcare (patient view)
+
+4. import day7_hibernate 
+- to revise hibernate steps.
+
+
+Day 8
+
+Today's Highlight - CRUD in Hibernate , Entity State Transitions with Session API
+
+1. import day8.1 , in your workspace as existing Maven Project
+1.1 Edit DB password from hibernate.cfg.xml
+1.2 drop table users from healthcare_1 db
+1.3 Run TestHibernate.java
+ - It will create the table
+1.4 Insert sample data from
+"day8_data\sample users data.txt"
+
+
+1.5 To revise completely , Trace the code in top down manner
+- Testers -> DAO -> Entity -> DB
+
+1.6 Delete user details by id.
+Hard Delete (un subscribe) user details
+i/p - user id
+o/p – message
+
+2. Mandatory  assignment
+
+CRUD operations on Product 
+
+Dev steps 
+
+2.1 import day7_lab (or your own project of yesterday -with products)
+
+Solve these objectives (as many as possible !)
+
+ 1. Add a new product
+i/p - product details (except id)
+o/p - message (success or failure)
+
+ 2. Display product details 
+     i/p - product id 
+o/p - product details OR error message
+
+ 3. Display   id , name , price  of all the products manufactured before specified date and from specific category
+i/p - date , category(enum)
+o/p - List of selected products details
+Hint -Use DTO
+
+4. Change Product price
+   i/p - product name
+   o/p - message
+
+5. Apply discount to all products , whose available quantity > specified quantity
+i/p - quantity n discount in %
+o/p - message
+
+6. Delete the products manufactured before specific date
+i/p - date
+o/p - message , including how many products are deleted.
+
+
+Day 9
+IMPORTANT day in advanced java training !(from project objective)
+1. import day9.2 in your workspace.
+- edit DB password
+- Force Update Maven Project
+- Run Maven Build 
+ Goals - clean compile
+
+Revise
+Inheritance strategy - mapped superclass
+one-one
+many-one
+many-many
+Patient Registration objective.
+
+Follow today's sequence along with code , for complete understanding .
+
+
+2. import day9.1 in your workspace.
+- edit DB password
+- Force Update Maven Project
+- Run Maven Build 
+ Goals - clean compile
+Revise
+Image handling.
+
+
+Day 10
+
+1. import day10.1 in your workspace
+- edit DB password
+- Force Update Maven Project
+- Run Maven Build 
+ Goals - clean compile
+Revise
+All Associations
+Bi dir association
+cascading
+JPA Fetch type.
+
+2. import "Template Projects\web_mvc_hibernate_template"
+- edit DB password
+- Force Update Maven Project
+- Run Maven Build 
+ Goals - clean compile
+
+Lab work - Complete Login - Logout flow (for patient)
+
+3. Optional work
+Establish below association mappings
+Department 1<------* Employee
+
+Employee 1------>1  Address
+
+Employee *<------*  Project
+
+Test Table creations.
+
+Day 11
+
+1. import day11.2 (Maven Spring Project) in your workspace
+- Force Update Maven Project
+- Clean & Compile
+- Revise Spring Bean life cycle 
+- Constructor based D.I
+
+2. import day11.3 (Maven Spring Project) in your workspace
+- Force Update Maven Project
+- Clean & Compile
+- Constructor based D.I
+- Setter Based D.I
+
+3. import day11.3 (Maven Spring Project) in your workspace
+- Force Update Maven Project
+- Clean & Compile
+- Factory Method based D.I
+
+4. import "Template Projects\web_mvc_hibernate_template"
+- Force Update Maven Project
+- Clean & Compile
+- Edit DB password
+- We will integrate Hibernate into web application
+
+
+Day 12
+Revise First 
+1. import day12.1 
+- Revise autowire=byName
+
+2. import day12.2 
+- Revise autowire=byType
+
+3. import day12.3 
+- Revise autowire=constructor
+
+4. import day12.4 
+- Revise Hybrid approach (lesser xml & majority annotations)
+
+
+Mandatory assignments
+
+1. Test Spring MVC Flow 
+- from Scratch
+Starting point 
+Copy & import 
+"Template Projects\spring_mvc_hibernate"
+1.1 Follow all the steps from 
+"day12_data\day12_help\Spring MVC Steps.txt"
+
+1.2 Must complete 
+- Test Flow (to render welcome page)
+
+
+2.
+import test_hibernate (Maven Standalone Project-it is not a web project) , in your workspace.
+If you want to start from scratch, creating Maven project from scratch 
+- Follow the steps from 
+"day7_data\day7_help\Hibernate Dev steps.txt"
+
+2.1 Establish below association mappings
+Department 1<------* Employee
+Employee 1------>1  Address
+Employee *<------*  Project
+Test Table creations.
+Must have common columns
+- id , creation date , update time stamp.
+
+
+2.2 Solve these objectives 
+1. Add new Department
+i/p - name , location
+o/p - success with dept id| failure message
+
+2. Add employee to the existing department
+i/p - dept id & employee details (name, gender, email ,password,salary...)
+o/p - success  | failure message
+
+3. List all employees from specified department name, with salary > specified salary
+i/p - department name , salary
+o/p - list
+
+4. Update emp details
+i/p - emp id , new salary, new password
+o/p - success  | failure message
+
+5. Hard delete employee details
+i/p - emp id
+o/p - success  | failure message
+
+6. Add new project 
+i/p - project name , start date , end date 
+o/p - success  | failure message
+
+7. Add emp to specific project
+i/p - emp id , project id
+o/p - success  | failure message
+
+8. Display all employees assigned to specified project .
+i/p project name
+o/p list
+
+
+
+Day 13
+1. import day13.3 (spring  boot project)
+ - as existing Maven Project
+- Force update Maven Project
+- Run as Maven Build 
+  Goals  - clean compile
+- Confirm Spring boot related dependencies under Maven local repo
+
+1.1 create database ems
+1.2 Edit password from <resources>/ application.properties file
+1.3 R click on day13.3 -> run as -> Spring boot app
+1.4 Check the console.
+
+
+
+
+
+2. We will trace entire flow first.
+1st Request
+URI
+/ctx_path/
+
+
+3. Solve new objectives 
+- Render department list as select-option list
+- Add a form
+- After selceting a department 
+ - Display emps from chosen department
+- Hard | Soft delete emp details
+- Update emp
+ - salary & password
+
+
+Problem - incorrect URL
+
+URL - http://localhost:8080/employee/list
+
+http://localhost:8080/ems/employee/list
+payload - deptId=2
+Instead of hardcoding URL -
+pass it through <c:url>
+
+
+Assignment Help
+Objective 
+list emps from chosen department
+1. Table - emps
+2. Entity - Employee , Department
+3. DAO 
+Emp dao
+- auto wire - EntityManager
+- jpql 
+ select e from Employee e where e.myDepartment.id=:id
+- after exec - rets List<Emp> -> service -> Emp controller
+URI - employee/list
+Method - POST
+payload - deptId = .....
+Annotation
+ @RequestParam Long deptId
+
+Eg. 
+@PostMapping("/list")
+public String renderEmpListByDeptId(@RequestParam Long deptId,Model map)
+{.......}
+
+----------------------
+OR
+
+Solve 
+list all the products from specified category
+Given 
+URL -http://host:port/ecommerce/products?category_id=1
+OR 
+you can hard code (just for now !) category id=1 , in ProductController
+
+
+
+Day 14
+
+1. import ems_boot (spring  boot project - updated today on git)
+ - as existing Maven Project
+- Force update Maven Project
+- Run as Maven Build 
+  Goals  - clean compile
+- Confirm Spring boot related dependencies under Maven local repo
+
+If you have not done this yesterday - 
+1.1 create database ems
+1.2 Edit password from <resources>/ application.properties file
+1.3 R click on ems_boot  -> run as -> Spring boot app
+1.4 Check the console - no errors ! - tables should be created
+1.5 Copy sample data
+
+2. We will revise first & then continue to 
+- Add status message (Flash Scope)
+- Update emp details
+
+
+3. Optional assignment
+- Add new emp details
+
+
+Day 15
+
+1. Download & extract
+- "Template Projects\React Frontend\users-frontend"
+-  npm install (to download node modules)
+- To run the react app on dev server 
+npm run dev
+
+
+2. import day15_REST (spring boot backend project) , as existing Maven project
+- Force update & Build - clean compile
+- Edit DB password
+Revise completely
+
+3. Run backend project
+- test it with swagger
+http://localhost:8080/swagger-ui/index.html
+
+4. Then Test it with React App
+
+5. Complete update & delete
+
+6. Mandatory & Important (for Module end lab exam)
+
+Download , extract & import 
+"Template Projects\spring_boot_backend_template"
+Same will be provided for lab exam
+
+6.1 Edit DB name(if required)  & password
+6.2 Run the spring boot app
+It should be error free.
+6.3 Refer to 
+"day15_data\restaurants sql.txt"
+
+6.4 Create backend application for
+- Get All available restuarants
+- Add new restaurant
+ -address, city, description, name
+- update restaurant details (address, city, description, name,status)
+ - get restaurant details by id
+Eg - URI /restaurants/{restaurantId}
+
+PUT 
+URI /restaurants/{restaurantId}
+
+
+-delete restaurant details
+URI /restaurants/{restaurantId}
+
+
+6.5 Test it using either postman or swagger.
+
+
+
+
+
+
+
+
+
+

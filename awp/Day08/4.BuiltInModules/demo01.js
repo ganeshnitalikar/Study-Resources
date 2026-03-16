@@ -1,0 +1,7 @@
+const os = require('os')
+console.log(typeof (os))
+// console.log(os)
+console.log('platform - ' + os.platform())
+console.log('version - ' + os.version())
+console.log('hostname - ' + os.hostname())
+console.log('arch - ' + os.arch())

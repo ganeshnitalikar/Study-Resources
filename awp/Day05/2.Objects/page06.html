@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Constructor Function
+        function Person(name, age) {
+            this.name = name
+            this.age = age
+        }
+
+        function displayPerson() {
+            console.log('Name - ' + this.name)
+            console.log('Age - ' + this.age)
+        }
+
+        const p1 = new Person('anil', 35)
+        const p2 = new Person('Mukesh', 40)
+        const p3 = new Person('Ramesh', 45)
+        const p4 = new Person('Suresh', 50)
+
+        p1.displayPerson = displayPerson
+        p2.displayPerson = displayPerson
+
+        //displayPerson()
+        p1.displayPerson()
+        console.log(p1)
+        console.log(p2)
+        console.log(p3)
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+
+void selectionSort(Object[] a) {
+    for(int i=0; i<a.length-1; i++) {
+        for(int j=i+1; j<a.length; j++) {
+            if(a[i].compareTo(a[j]) > 0) {
+                Object t = a[i];
+                a[i] = a[j];
+                a[j] = t;
+            }
+        }
+    }
+}
+
+<T> void selectionSort(T[] a, Comparator<T> c) {
+    for(int i=0; i<a.length-1; i++) {
+        for(int j=i+1; j<a.length; j++) {
+            if(c.compare(a[i], a[j]) > 0) {
+                T t = a[i];
+                a[i] = a[j];
+                a[j] = t;
+            }
+        }
+    }
+}
+
+==================================================================
+1. Write a generic static method to find minimum from an array of Number.
+    ```Java
+    // a generic static method to find minimum from an array.
+    static <T> T getMin(T[] arr, Comparator<T> c) {
+        T min = arr[0];
+        for(int i=1; i<arr.length(); i++) {
+            if(c.compare(arr[i], min) < 0)
+                min = arr[i];
+        }
+        return min;
+    }
+
+    public static void main(String[] args) {
+        Integer []arr = { 33, 55, 77, 11, 22 };
+        // local class
+        class IntegerComparator implements Comparator<Integer> {
+            public int compare(Integer x, Integer y) {
+                return x - y; // Integer.compare(x, y);
+            }
+        }
+        Integer min = getMin(arr, new IntegerComparator());
+        System.out.println("Minimum: " + min);
+    }
+    ```
+    * OR
+    ```Java
+    // a generic static method to find minimum from an array of "Number"
+    static <T extends Number> T getMin(T[] arr) {
+        T min = arr[0];
+        for(int i=1; i<arr.length(); i++) {
+            if(arr[i].doubleValue() < min.doubleValue())
+                min = arr[i];
+        }
+        return min;
+    }
+    public static void main(String[] args) {
+        Integer []arr = { 33, 55, 77, 11, 22 };
+        Integer min = getMin(arr);
+        System.out.println("Minimum: " + min);
+    }
+    ```

@@ -1,0 +1,39 @@
+﻿<html>
+    <head>
+    <title>Create New Record</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+    </head>
+<body style="margin : 30px" class="container">
+    <hr />
+    <a href="/Home/Index" class="btn btn-primary">Back to Home</a>
+    <hr />
+    <div class="table-responsive">
+       <form action="/Home/AfterCreate" method="post">
+            <table class="table table-bordered text-center">
+                <tbody>
+                    <tr>
+                        <td>Name:</td>
+                        <td>
+                            <input type="text" name="Name" />
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Address:</td>
+                        <td>
+                            <input type="text" name="Address" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <input type="submit" name="btnSubmit" value="Create Record" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+       </form>
+    </div>
+
+</body>
+</html>

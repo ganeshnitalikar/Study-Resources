@@ -1,0 +1,12 @@
+Username :sunbeam-dac
+Token : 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
+
+C++ Repositories :- https://sunbeam-dac-aug25@github.com/sunbeam-dac-aug25/cpp
+
+DBT Repositories :- https://sunbeam-dac-aug25@github.com/sunbeam-dac-aug25/dbt
+
+AWP Repositories :- https://sunbeam-dac-aug25@github.com/sunbeam-dac-aug25/awp
+
+Core Java Repositories :- https://sunbeam-dac-aug25@github.com/sunbeam-dac-aug25/corejava
+
+SDM Repositories :- https://sunbeam-dac-aug25@github.com/sunbeam-dac-aug25/sdm

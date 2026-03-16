@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function executer(n1, n2, fn) {
+            const res = fn(n1, n2)
+            console.log('result - ' + res)
+        }
+
+        // const add = (n1, n2) => {
+        //     const res = n1 + n2
+        //     return res
+        // }
+        // executer(10, 20, add)
+
+        executer(10, 20, (n1, n2) => {
+            const res = n1 + n2
+            return res
+        })
+
+        executer(30, 10, (n1, n2) => {
+            return n1 - n2
+        })
+
+        executer(30, 10, (n1, n2) => n1 * n2)
+
+
+    </script>
+</body>
+
+</html>

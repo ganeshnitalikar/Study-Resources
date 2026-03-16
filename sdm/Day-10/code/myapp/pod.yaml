@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: myapp
+  labels:
+    app: myapp
+spec:
+  containers:
+    - name: container1
+      image: amitksunbeam/website
+      ports:
+        - containerPort: 80

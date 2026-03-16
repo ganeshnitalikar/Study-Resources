@@ -1,0 +1,120 @@
+HIBERNATE NOTES
+
+
+session.beginTrasaction(); //create transaction
+
+session.persist(User u); //insert entity to db
+session.find(User.class , userId) // select entity from database(for first time ) after that it will load from l1 cache
+//find will only work to load single row using primary key only 
+//it will fail for non pk columns(even if they are unique)
+cause hibernate knows 4 things about db 
+ table
+ primary key 
+ mapping 
+ sql structure
+
+
+
+
+---------------------SELECT QUERIES-----------------------
+
+jpql e.g - select u from User u;
+session.createQuery(jpql, User.class).getResultList(); // returns the list of PERSISTENT entities;
+
+jpql e.g - select u from User u where u.userRole = :r1 and u.dob > :date;
+session.createQuery(jpql, User.class).setParameter("r1", role1).setParameter("date", localDate1).getResultList();
+//returns users by role and date 
+
+jpql e.g - select u.lastName from User u where u.userRole = :r1;
+session.createQuery(jpql , User.class).setParameter("role", role1).getResultList();
+
+**TO GET ONLY SELECTED DETAILS FROM THE DATABASE USE DTO**
+
+jpql e.g - select new com.healthcare.dto.UserDto(u.firstName, 
+u.lastName, u.dob) from User u where u.userRole=:r1;
+session.createQuery(jpql , User.class).setParameter("r1" , role1).getResultList();
+
+
+--------------------UPDATE QUERY------------------------
+first we load the data into l1 cache by selecting from db .
+now the entity is in persistent state . 
+now any changes done before the commit on PERSISTENT ENTITY will get committed to db at the time of tx.commit(); 
+.commit() 
+ 1) 
+ 	calls session.flush() 
+	does the dirty checking of l1 caches w.r.t database 
+	then as per the query performs the dml 	operation(insert , update , delete)
+ 2) 
+	session.close() 
+	clears the l1 caches and returns the database 	connection to the pool
+	
+**to update a user ** 
+User u = null;
+Transaction tx = session.beginTransaction();
+String jpql = "select u from User u where u.email = :email and password = :password";
+try{
+  u = session.createQuery(jpql , User.class).setParameter("email", email).setParameter("password", password).getSingleResult();
+u.setPassword(newPassword);
+tx.commit();
+sysout("Password Updated");
+}catch(Exception e){
+	if(tx != null){
+	    tx.rollback();
+	}
+throw e;
+}
+u.setPassword("123") //at this line the entity is in DETACHED state so the changes will not be reflected in db 
+
+
+**to peform updation on db directly
+jpql = "UPDATE User u SET u.regAmount = u.regAmount-:discount where u.dob < :date and u.userRole=:role";
+int updateCount = session.createMutationQuery(jpql).setParameter("discount", discount).setParameter("date", date).setParameter("role",role1).executeUpdate();
+//performs updation
+Returns:
+the number of affected entity instances (may differ from the number of affected rows)
+
+
+-------------------------DELETE --------------------------
+
+
+
+@Annotations
+
+ENTITY 
+class level = 
+@Entity [manadatory]
+@Table(name = "products")
+
+
+
+field level
+@Id [manadatory]
+@Column(name = "column_name" , nullable = false, unique=true)
+
+
+
+LOMBOK 
+@Getter
+@Setter
+@ToString(exclude ={..} , callSuper = true)
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@RequiredArgsConstructor
+
+for EntityBase Class
+@MappedSuperclass -- class level
+@CreationTimeStamp -- field level
+@UpdateTimeStamp  -- field level
+@Version  -- field level
+
+
+ASSOCIATION 
+
+@OneToOnel(mappedBy  = "chosenRestaurant", CascaseType.ALL)
+@OneToMany
+@ManyToOne
+@ManyToMany
+
+
+@JoinColumn(name = "user_id", nullable = false)

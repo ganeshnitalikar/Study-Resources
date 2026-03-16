@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        "use strict"
+        let n1 = 10;
+
+        function f1() {
+            let n2 = 20
+            //n3 = 30 // global variables
+            // error for n3 only if we "use strict"
+            console.log("Inside f1() n1 - " + n1)
+            console.log("Inside f1() n2 - " + n2)
+            console.log("Inside f1() n3 - " + n3)
+        }
+
+        function f2() {
+            let n1 = 100
+            console.log("Inside f2() n1 - " + n1)
+            //console.log("Inside f2() n2 - " + n2) // ERROR
+            console.log("Inside f2() n3 - " + n3)
+        }
+
+        f1()
+        f2()
+
+    </script>
+</body>
+
+</html>

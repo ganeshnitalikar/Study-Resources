@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day03\\Day03_Soln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D91DF022-DE64-4E66-A6C3-AF205AE7442F}|06_Delegates\\06_Delegates.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day03\\day03_soln\\06_delegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D91DF022-DE64-4E66-A6C3-AF205AE7442F}|06_Delegates\\06_Delegates.csproj|solutionrelative:06_delegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC5FECF5-B288-4F30-AC5D-D6F4AF1D7F29}|05_Generics\\05_Generics.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day03\\day03_soln\\05_generics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC5FECF5-B288-4F30-AC5D-D6F4AF1D7F29}|05_Generics\\05_Generics.csproj|solutionrelative:05_generics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day03\\Day03_Soln\\06_Delegates\\Program.cs",
+              "RelativeDocumentMoniker": "06_Delegates\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day03\\Day03_Soln\\06_Delegates\\Program.cs",
+              "RelativeToolTip": "06_Delegates\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAwwGwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T07:13:57.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day03\\Day03_Soln\\05_Generics\\Program.cs",
+              "RelativeDocumentMoniker": "05_Generics\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day03\\Day03_Soln\\05_Generics\\Program.cs",
+              "RelativeToolTip": "05_Generics\\Program.cs",
+              "ViewState": "AgIAAAUBAAAAAAAAAAA7wAkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T05:25:41.499Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

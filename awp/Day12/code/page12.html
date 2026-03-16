@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+      .country {
+        border: solid;
+        padding: 20px;
+        margin: 10px;
+        background-color: beige;
+        font-family: Arial, Helvetica, sans-serif;
+        border-radius: 10px;
+        display: inline-block;
+        box-shadow: 5px 0px 5px gray;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+      const root = document.getElementById('root')
+
+      // array of strings
+      const countries = ['india', 'uk', 'japan', 'bhutan', 'russia', 'Germany']
+
+      // render the array
+      const div = countries.map((country, index) => {
+        return (
+          <div
+            className='country'
+            key={index}
+          >
+            {country}
+          </div>
+        )
+      })
+
+      ReactDOM.createRoot(root).render(div)
+    </script>
+  </body>
+</html>

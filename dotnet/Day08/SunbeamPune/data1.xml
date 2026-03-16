@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <Emp>
+    <No>1</No>
+    <Name>mahesh</Name>
+    <Address>pune</Address>
+  </Emp>
+  <Emp>
+    <No>2</No>
+    <Name>nilesh</Name>
+    <Address>mumbai</Address>
+  </Emp>
+  <Emp>
+    <No>3</No>
+    <Name>amit</Name>
+    <Address>kolhapur</Address>
+  </Emp>
+  <Emp>
+    <No>4</No>
+    <Name>ketan</Name>
+    <Address>sangli</Address>
+  </Emp>
+  <Emp>
+    <No>5</No>
+    <Name>sameer</Name>
+    <Address>panji</Address>
+  </Emp>
+</NewDataSet>

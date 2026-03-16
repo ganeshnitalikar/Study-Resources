@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+      // get root element
+      const root = document.getElementById('root')
+
+      // objects
+      const p1 = { name: 'person1', age: 20, city: 'pune' }
+      const p2 = { name: 'person2', age: 10, city: 'mumbai' }
+      const p3 = { name: 'person3', presentAge: 40, address: 'nashik' }
+
+      const car1 = { model: 'triber', company: 'renault', price: 10 }
+      const computer = { model: 'iMac', company: 'Apple', price: 750000 }
+
+      function Person(props) {
+        console.log(`props: `, props)
+
+        return (
+          <div>
+            <h2>Person Information</h2>
+            <div>name: {props['name']}</div>
+            <div>age: {props['age']}</div>
+            <div>city: {props['city']}</div>
+            <hr />
+          </div>
+        )
+      }
+
+      function Car(props) {
+        // object destructuring
+        const { model, company, price } = props
+
+        return (
+          <div>
+            <h2>Car Information</h2>
+            <div>model: {model}</div>
+            <div>company: {company}</div>
+            <div>price: {price}</div>
+          </div>
+        )
+      }
+
+      function Computer({ model, company, price }) {
+        return (
+          <div>
+            <h2>Computer Information</h2>
+            <div>model: {model}</div>
+            <div>company: {company}</div>
+            <div>price: {price}</div>
+          </div>
+        )
+      }
+
+      const div = (
+        <div>
+          <Person
+            name={p1.name}
+            age={p1.age}
+            city={p1.city}
+          />
+
+          <Person
+            name={p2.name}
+            age={p2.age}
+            city={p2.city}
+          />
+
+          <Person
+            name={p3.name}
+            age={p3.presentAge}
+            city={p3.address}
+          />
+
+          <Car
+            model={car1.model}
+            company={car1.company}
+            price={car1.price}
+          />
+
+          <Computer
+            model={computer.model}
+            company={computer.company}
+            price={computer.price}
+          />
+        </div>
+      )
+
+      // render the element
+      ReactDOM.createRoot(root).render(div)
+    </script>
+  </body>
+</html>

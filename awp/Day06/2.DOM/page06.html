@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <h1 id="id_h1">Heading</h1>
+    <p class="p1">Address : </p>
+    <p class="p1">Phone:987XXXXXXX</p>
+    <h2>Who is it - ?</h2>
+    <button onclick="showHeading()">Show Heading</button>
+    <button onclick="showContact()">Show Contact</button>
+    <button onclick="doWork()">Who is it?</button>
+
+    <script>
+        function showHeading() {
+            const h1 = document.getElementById('id_h1')
+            console.dir(h1)
+            h1.innerText = 'Sunbeam Infotech'
+            h1.style.color = 'red'
+        }
+        function showContact() {
+            const arr = document.getElementsByClassName('p1')
+            console.log(arr)
+            arr[0].innerHTML = '<b>Address: Hinjewadi, Pune</b>'
+            arr[1].innerText = 'Phone : 9876543210'
+            arr[1].style.color = 'blue'
+        }
+
+        function doWork() {
+            const name = prompt('Who is it ?')
+            const h2 = document.getElementsByTagName('h2')
+            // h2[0].innerText = 'Who is it - ' + name
+            h2[0].innerText = `Who is it - ${name}`
+        }
+    </script>
+</body>
+
+</html>

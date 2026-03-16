@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // create root element
+      const root = document.getElementById('root')
+
+      // create a child element
+      const h1 = React.createElement('h1', {}, 'Child element of div')
+      const h2 = React.createElement('h2', {}, 'Child element of div')
+
+      // create parent div
+      const div = React.createElement('div', {}, [h1, h2])
+
+      // render the element
+      ReactDOM.createRoot(root).render(div)
+    </script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function square(n1) {
+            const sqr = n1 * n1
+            return sqr
+        }
+
+        let result = square(5)
+        console.log("result - " + result)
+
+
+        result = square(5.5)
+        console.log("result - " + result)
+
+        result = square(true)
+        console.log("result - " + result) // 1
+
+        result = square(null)
+        console.log("result - " + result) // 0
+
+        result = square("sunbeam")
+        console.log("result - " + result) // NaN
+
+        result = square()
+        console.log("result - " + result) // NaN
+
+    </script>
+</body>
+
+</html>

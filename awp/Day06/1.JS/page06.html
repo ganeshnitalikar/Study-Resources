@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+
+<body>
+    <script>
+        const arr = [10, 20, 30, 40, 50]
+        console.log(arr)
+
+        arr.pop()
+        console.log(arr)
+
+        arr.forEach((e) => console.log('element - ' + e))
+
+        const arr1 = [2, 5, 7, 8, 9, 12]
+        // arr1.forEach(e => {
+        //     if (e % 2 == 0)
+        //         console.log(e)
+        // })
+
+        const res1 = filter(e => e % 2 == 0)
+        console.log(res1)
+
+        // square of all n arr1.umbers in the array
+        // arr1.forEach(e => {
+        //     const res = e * e
+        //     console.log(res)
+        // })
+
+        const res2 = arr1.map(e => e * e)
+        console.log(res2)
+
+        // concat JS after all numbers in the array
+        const res3 = arr1.map(e => e + 'JS')
+        console.log(res3)
+
+
+    </script>
+</body>
+
+</html>

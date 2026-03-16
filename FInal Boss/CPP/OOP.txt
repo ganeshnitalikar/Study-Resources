@@ -1,0 +1,83 @@
+OOP 
+Major Pillars 
+ - Abstraction - 
+	- to show only essential details  
+        - hide complexity from end user 
+        - to achieve simplicity 
+	 It is a process of getting essential things from object. It describes outer behaviour of the object
+ - Encapsulation - 
+        - to achieve data hiding(security)
+        - Binding of data and code together is called encapsulation.Encapsulation represents, internal behaviour of the object.
+ - Modularity - 
+        - to minimize module dependency 
+It is the process of developing complex system using small parts
+ - Hierarchy - 
+        - to achieve code reusability
+ Types of hierarchy:
+1. Has-a / Part-of => Association
+2. Is-a / Kind-of => Inheritance / Generalization
+3. Use-a => Dependency
+4. Creates-a => Instantiation
+  
+Minor Pillars 
+ - Typing 
+        - to reduce maintenance of the system
+	Typing is also called as polymorphism
+Compile time polymorphism
+ It is also calling static polymorphism / Early binding / Weak Typing / False polymorphism.
+ We can achieve it using:
+1. Function Overloading
+2. Operator Overloading
+3. Template
+o Run time polymorphism
+ It is also calling dynamic polymorphism / Late binding / Strong Typing / True polymorphism.
+ We can achieve it using:
+1. Function Overriding.
+ - Concurrency 
+	- to utilize h/w resources efficiently 
+In context of operating system, it is called as multitasking.
+• It is the process of executing multiple task simultaneously.
+• Main purpose of concurrency is to utilise CPU efficiently
+ - Persistence
+        - to maintain state of object on secondary storage 
+ It is a minor pillar of oops.
+• It is process of maintaining state of object on secondary storage.
+• In C++, we can achieve Persistence using file and database
+
+Class 
+
+Constructor 
+
+Destructor
+
+Object 
+
+Function Overloading(Compile Time Polymorphism)
+
+Association 
+
+Aggregation 
+
+Inheritence 
+
+Diamond Problem 
+
+Virtual Inheritence 
+
+Upcasting 
+
+Downcasting
+
+Object Slicing
+
+Deep Copy 
+
+Shallow Copy
+
+this pointer(reference)
+
+static 
+
+
+
+

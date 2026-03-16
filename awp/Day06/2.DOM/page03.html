@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="id_h1">Heading</h1>
+        <p id="id_add">Address : </p>
+        <p id="id_p">Phone:987XXXXXXX</p>
+        <button onclick="showHeading()">Show Heading</button>
+        <button onclick="showContact()">Show Contact</button>
+    </div>
+    <script>
+        function showHeading() {
+            const h1 = document.getElementById('id_h1')
+            h1.innerText = 'Sunbeam Infotech'
+        }
+        function showContact() {
+            const p = document.getElementById('id_p')
+            p.innerText = 'Phone : 9876543210'
+
+            const add = document.getElementById('id_add')
+            //add.innerText = 'Address : Hinjewadi, Pune'
+
+            //add.innerText = '<b>Address : Hinjewadi, Pune</b>'
+
+            add.innerHTML = '<b>Address : Hinjewadi, Pune</b>'
+        }
+    </script>
+</body>
+
+</html>

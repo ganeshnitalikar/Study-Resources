@@ -1,0 +1,102 @@
+1.Checking Present Working Directory
+$ pwd
+/home/sunbeam
+
+2. Listing Directory Contents
+$ ls
+Desktop  Documents  Downloads  Pictures  Music
+
+3. Creating a New Directory
+$ mkdir Dac_Day_1
+$ ls
+Desktop  Documents  Downloads  Pictures  Music  Dac_Day_1
+
+4. Changing Directory
+$ cd Dac_Day_1
+$ pwd
+/home/student/Dac_Day_1
+
+5. Creating Files
+$ touch file1.txt
+$ ls
+file1.txt
+
+6. Displaying File Contents
+$ cat file1.txt
+# (no output since file is empty)
+
+7. Creating a File using cat
+$ cat > notes.txt
+This is my first Linux practice file.
+Press Ctrl+D to save.
+
+$ cat notes.txt
+This is my first Linux practice file.
+
+8. Appending Data to a File
+$ cat >> notes.txt
+Adding another line.
+Press Ctrl+D to save.
+
+$ cat notes.txt
+This is my first Linux practice file.
+Adding another line.
+
+9. Copying a File
+$ cp notes.txt copy_notes.txt
+$ ls
+copy_notes.txt  file1.txt  notes.txt
+
+10. Renaming or Moving a File
+$ mv copy_notes.txt mynotes.txt
+$ ls
+file1.txt  notes.txt  mynotes.txt
+
+11. Creating and Copying Directories
+$ mkdir backup
+$ cp -r src_dir_path destination_path/
+
+12. Removing Files and Directories
+$ rm file1.txt
+$ ls
+mynotes.txt  notes.txt  backup
+
+$ rm -r dirpath 
+$ ls
+mynotes.txt  notes.txt
+
+
+13. Using sudo for Administrative Commands
+
+$ sudo apt update
+[sudo] password for student:
+Hit:1 http://archive.ubuntu.com/ubuntu jammy InRelease
+Fetched 12.3 MB in 2s (5,670 kB/s)
+Reading package lists... Done
+
+
+$ sudo apt install gcc
+Reading package lists... Done
+Building dependency tree... Done
+The following NEW packages will be installed:
+  gcc python3 vim
+Do you want to continue? [Y/n] y
+...
+Setting up vim (2:8.2.3995-1ubuntu2) ...
+
+
+14. Special cd Commands
+$ cd ~
+$ pwd
+/home/sunbeam
+
+$ cd /
+$ pwd
+/
+
+$ cd -
+/home/student
+
+$ cd ..
+$ pwd
+/home

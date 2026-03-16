@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function add(n1, n2) {
+            const res = n1 + n2
+            console.log('addition - ' + res)
+        }
+        const myadd = add // function alias
+        console.log(add)
+        console.log(myadd)
+        add(10, 20)
+        myadd(10, 20)
+    </script>
+</body>
+
+</html>

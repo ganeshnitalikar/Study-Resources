@@ -1,0 +1,102 @@
+*************************SPRING*********************************
+
+DATA ACCESS/INTEGRATION               WEB
+[JDBC, ORM,OXM, JMS, Transactions]   [WebSocket , Servelet , Web, Portlet]
+AOP ASPECTS INSTRUMENTATION MESSAGING 
+
+CORE CONTAINER(Beans , Core, Context, SpEL-Spring Expression Language) 
+
+TEST
+
+
+
+
+
+org.springframeworks.beans.factory.BeanFactory(i/f) -- spring container
+
+ApplicationContext extends BeanFactory --
+
+
+
+
+
+
+*****************FULL FLOW OF SPRING-BOOT************************************
+package - org.springframework.web.
+
+
+
+spring boot comes with embedded tomcat server 
+-- initialization of webcontainer by tomcat server using web.xml file (which is merged into application.properties)
+   configuration for web container -- application-name - app , context-path - /cnt_path, port number -default(8081)
+-- initialization of spring container by web container using spring-servelet.xml(which is merged into application.properties)
+   configuration for spring container -- there is no explicit configuration for spring container in Spring Boot but in xml we have to add xml namespace , xml context , then two tags mvc:annotation-based , context:component-scan , these two tages enable internal class level annotation and scanning for spring beans based on annotation ..
+     after initialization of spring container spring container
+	it initializes the hikari30 dbcp pool 
+     after initializing the dbcp it initializes hibernate instance
+	after hibernate configuration it starts executing the entity operation(create , alter ,drop)
+	then EntityManagerFactory object is created 
+
+	bean lifecycle begins all the beans are initialized (singleton , eager)
+
+LiveReload server starts running 
+	
+
+*********************HIBERNATE FLOW****************************************
+
+package name - org.hibernate , 
+important - transaction , query , criteria 
+
+architecture 
+       
+	JAVA APPLICATION 
+	HIBERNATE (SESSION FACTORY , SESSION, DBCP, [QUERY, TRANSACTION , CRITERIA])
+	JDBC
+	DATABASE
+
+
+1) Hibernate.Configuration().configure().getSessionFactory() --- create singleton sessionfactory object 
+2) getSessionFactory().getCurrentSession() -- returns the session object 
+3) session.beginTransaction()
+	session object has L1 cache and a pooled out dbcp connection 
+	Persistent Entity -- Entity present in L1 cache as well as in DB
+	Transient Entity -- Entity Present in heap only 
+	Detached Entity -- Entity not present in L1 cache but present in db
+	Removed -- Entity marked for removal 
+	
+	Operation performed on persistent entry between transaction boundry will be put into database on tx.commit() [update logic]
+
+	session.find(ClassName.class,Primary_key);
+		-- it will check if entity is present in L1 cache and it will return that else it will fire a select query and returns a persistent entity 
+	
+	datatype in hibernate- 
+	Entity - has it's own primary key . has its own existence 
+	Value Type - does not have its own existence 
+		basic value type - Person has a firstName. 
+					@Basic(optional)
+		Composite Value type - Person has a AdharCard
+					@Embeddeable(manadatory) cls levl over value type
+					@Embedded (optional ) while adding it in entity
+		Collection Type - Person has skills 
+					for basic value type collection no need of annotation. 				
+					for collection of composite type 
+					@ElementCollection(manadatory) - 
+					@CollectionTable(optional)  to give table details(in db) 
+
+	tx.commit() 
+	1)session.flush() -- dirty checking (comparision of L1 cache with database ) -- 
+				insert if entity is present on L1 and not in db
+				update if entity is present on L1 and in db
+				delete if entity is marked for removal
+	2)session.close() -- L1 cache is destroyed (persistent entities become detached)
+			     pooled out connection returns to pool
+	tx.rollback()
+	1)session.close() 
+
+
+*********************************************BACKEND*********************************************************************
+
+why use ResponseEntity<T> ?
+
+	
+	

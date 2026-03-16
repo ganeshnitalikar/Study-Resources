@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Heading</h1>
+    <p>Address:</p>
+    <p>Phone:987XXXXXXX</p>
+    <button onclick="showHeading()">Show Heading</button>
+    <button onclick="showContact()">Show Contact</button>
+
+    <script>
+        function showHeading() {
+            const h1 = document.firstElementChild.lastElementChild.firstElementChild
+            h1.innerText = 'Sunbeam Infotech'
+        }
+        function showContact() {
+            const p = document.firstElementChild.lastElementChild.children[1]
+            p.innerText = 'Phone : 9876543210'
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,314 @@
+user creation 
+
+CREATE USER userName@locahost identified by 'password';
+select user , host from MySQL.user;
+grant all privileges on dacdb.* to dac@lcalhost;
+
+SELCTION -- selecting all columns(*)
+PROJECTION -- selectin particular columns(column_name)
+
+
+SELEC * FROM EMPS;
+
+here searching takes place in harddisk 
+
+Operators in sql --
+relational - > >= < <= != or <> = 
+logical NOT AND OR 
+arithmatic () / * + - 
+
+computed columns/pseudo columns 
+selct sal*12 from emps;
+alias - select sal*12 as 'Annual Salary' from emps;
+
+
+SELECT * 
+FROM table_name
+WHERE condition
+HAVING 
+GROUP BY 
+ORER BY 
+LIMIT 
+
+**IMP**
+- after installing mysql it comes with 6 db, 4 users(root, MySQL.sys,) , 78 system 
+- dual table it contains only one row 
+- if we use distinct with another table that table is sorted first which will take time hence we use dual it ontains only one column and row 
+- 
+
+blank padded comparison - 
+comparing two string two strings of different lengths the shorter of the two strings is temporarily padded on rhs with blank spaces such that their length beocme equal then it will start the comparison
+in case of numbers 0's are added on left
+
+************IS OPERATOR***************
+in case of pessimistic querying (searching for null) 
+select * from emps where fname = null; //ERROR
+use is or isnot operator for null comparisons
+select * from emps where fname is null;
+
+
+**************DISTINCT***************************
+-used for suppressing duplicates 
+-when distinct is used first sorting takes place 
+- then duplicates are removed 
+-heavy operation , 
+-distinct has to be specified before all the coloumns
+
+*************************************************
+
+*****************ORDERBY*************************
+-used for presentation purposes/ reporting purposes
+-by default ascending order 
+-no upper limit on the number of columns in order by clause
+-it should be the last clause in select statement
+*************************************************
+
+****************HAVING**************************
+- to works after the summation 
+- e.g select deptno, sum(sal) from emp group by deptno having sum(sal) > 17000;
+- whichever column present in select clause they can be used in having clause
+- e.g select deptno, sum(sal) from emp group by deptno having deptno = 1;
+- if we have 1 coloumn in group by clause then its 2d query, if 2 column then its 3d query 
+- this is known as spatial / multidimensional query
+************************************************
+
+select clause - used to restrict the columns
+from clause - useed to specify the tables
+where clause - used to restrict the rows
+order by clause - used for sorting
+for update clause - used for lock the rows manually
+group by clause - used for grouping 
+
+
+***************GROUPBY**************************
+- used for grouping
+- select deptno, sum(sal) from emp group by deptNo;
+RULES - 
+1. Whichever column is present in select clause it has to be present in group by blcause 
+select deptno, sum(sal) from emp group by deptno;
+2.whichever column is present in group by clause it ma or may not be present in select clause 
+3.where clause has to be specifid before the groupby clause
+select deptno , sum(sal) from emp where sal>7000 group by deptno;
+
+4.no limit on coloumns in group by clause
+
+
+************************************************
+
+**************LIKE*******************************
+-wildcards - %(any char or number ) 
+ _(any char, num exactly 1 char)
+
+e.g - select * from emp where ename like 'A%' ; //starts with a 
+'%A' //ends with a 
+'_A_' // exactly of 3 length with a in middle
+'__A%' // thrid letter is A
+'____' //has only 4 letters
+*************************************************
+
+**********************BETWEEN********************
+- between is used in place of and 
+- it is faster since it is precompiled function
+-between is not inclusive
+select * from emps where date >= '2024-01-01' and date <= '2024-12-31'
+select * from emps where date between '2024-01-01' and '2024-12-31'
+ 
+-ANY()
+-faster
+-used in place of or 
+-with any relationship operator can be used e.g- -- = any(), != any(), > any(), >= any()
+-any operator works in MySQL only if it is used in sub query
+select  * from emps where deptno=10 or deptno= 20;
+select * from emps where detpno = any(10,20,30);
+
+-in()
+-fastest
+- with any only in and notin can be used
+- in for equality or inequality 
+
+
+*************************************************
+
+SELECT deptno, job,ename, sal, hiredate from emp where deptno = 10 order by ename;
+first selecting 5 columns from emp table in hard disk 
+where clause use to search on hard disk 
+result brought to ram - then it is sorted
+*************************************************
+GENERAL POINTS 
+- in RDBMS , every row is a file , row are fragented all over ard disk .. it is done to speed up insert operation
+-
+
+
+-----------------------------------------------------------
+TRANSACTION PROCESSING
+commit - saves all changes it is the end of the transaction 
+rollback - rollback the changes till last commit (only the dml commands will be undone)
+savepoint - is a point in work similar to miestone
+max - 30 chars are allowed in savepoint name
+you can have two savepoints with same name in scope
+
+read and write consistency 
+- you can only commit or rollback the changes made in your session (isolation)
+- when select query is fired only commited data of all users plus changes made by you
+- automatic row locking - when you update or delete that row is locked for other user(readonly)
+-data can be inserted , other users can view the older data but they cannot update or delete the rows locked by user1
+-locks are released automatically when transation is commited or rollbacked
+
+PESSIMISTIC ROW LOCKING
+-manually lock the rows the rows of the table before issuing update and delete 
+-to lock the rows manually your will have to use select statement with a for update ...
+
+---select * from emp for update;
+---select * from emp for update wait ; //if row is not available wait
+---select * from emp for update nowait ; //if row is not available throw error and abort
+---select * from emp for update wait 50; //wait for 50 seconds in request queue
+
+------------------------------------------------------------
+
+Single Row Functin - Character , Number , Date ,List Environment Functions will operate on 1 row at a time . 
+e.g Upper(enam), round(sal, -3) etc
+Multi Row Functions - group functions 
+
+Character Funcions - 
+- concat(fname, lastname) max 255 function within function
+- upper(fname) - upper case
+- lower(lname) - lower case 
+- initcap(fname) - not in mysql 
+- lpad(ename , 25, ' ') - output is right justified 
+- rpad(ename, 25, '*') - output is left jistified
+- ltrim(ename); - removes the blank spaces on left side 
+- rtrim(ename) - removes the blank spaces on right side
+- trim(ename) - combination of ltrim() , rtrim()
+- substr(ename, 3) - e.g Arun Purun --> un Purun (returns from 3rd char)
+- substr(ename, 3, 2) - 2 characters from 3rd place --> un
+- replace(ename, 'un', 'xy') - replace un with xy
+- instr(ename, 'un') // returns starting position of string place in integer
+- length(ename) //returns lenght of string 
+- ascii(ename) //returns the first characters
+- char(65 using utf8)
+- soundex(ename) // 
+
+Number Functions - 
+float(7,3) // 7 precision , 3 scale(decimal) 
+round(sal) // returns integer (without decimal)
+round(sal,1) // returns decimal with one digit after decimal
+round(sal,-2) // e.g 1234.567 ... select round(sal, -2) from emp; --> 1200, for -3 returns 1000
+truncate(sal, 0) //removes the decimal places 
+ceil(sal) // if there is any value in decimal it will add 1 to the whole number ---> 1235
+floor(-3.6) //it cuts off the decimal and returns number , same as truncate 
+sign(-15) // returns -1 if negative , 0 if zero , +1 if positive 
+mod(9,5) //returns remainder 
+sqrt(81) //returns squareroot(works only for positive number)
+power(10,3) //return 10 to the power 3 
+power(10,1/3) //returns cuberoot of 3
+abs(-10) // always return a positive number 
+sin(X), cos(x), tan(x) - x must be in radians
+
+Date And Time Functions
+sysdate() -returns sys date and time , returns date time of execution completion
+now() - returns datetime of beginnni of execution 
+adddate(sysdate(),1) //add a day
+datediff(sysdate(),hiredate) //returns the number of days b/w wo dates
+DATE_ADD(hiredate, interval 2months) -- adds two months to hiredate , -2 removes two months from hiredate
+last_day(hiredate) - returns the last day of month 
+dayname(sysdate()) - returns the day(Friday)
+addtime(sysate(), '1') - adds a second 
+
+List Functions 
+ifnull(sal, 0 ) -- if sal is null then sal is assignd with 0 value
+greatest(sal,300) -- returns greatest of two for every row 
+lowest(sal, 1000) -- returns lowest of two for every row
+
+Group Functions/Aggregate Functions (only that column is brought to ram, null values are not counted)
+sum(sal) - returns sum of sal column
+avg(sal) - returns average of sal column
+min(sal) - returns minimum of sal
+max(sal) - reurns max of sal
+count(sal) - returns the row count(null rows are not counted)
+count(*) - returns count of all rows
+stddev(column) - calculates standard deviation for a column
+variance(); - variance of a column
+
+------------IMP GROUP FUNCTION POINTS--------------
+select ename, min(sal) from emp; //NOT ALLOWED TO SELECT COLUMN WITH GROUP FUNCTION,, but if we have group by clause with same column as in select then it is allowed 
+select deptNo , sum(sal) from emp group by deptno; //allowed 
+select upper(ename), min(sal) from emp //SELECTING SINGLE ROW FUNCTION WITH GROUP FUNCION NOT ALLOWED 
+select * from emp where sal>avg(sal); //USING GROUP FUNCTION IN WHERE CLAUSE IS NOT ALLOWED
+
+---------------------------------------------------
+
+
+**************************SQL********************************
+Data Manupilation Language(DML)
+--INSERT - 
+--UPDATE - 
+update emps set sal = 10000 where empId = 1;
+--DELETE - 
+delete from emps where empid = ; //deletes a single row
+delete from emps; //deletes all the rows table becomes empty
+
+
+***********************JOINS********************************
+- data is not store in one table(to avoid redudandancy)
+- e.g select dname, ename from emp , dept where dept.deptno = emp.deptno;
+- dept - driving table, emp - driven table
+- in order for the join to worrk faster preferably the driving table should be table with lessser number of rows, and driving table should be last 
+- for join to work no need of same column in tables, only the data type should be the same of common column and their should be some logical relation between them
+- 1) EquiJoin - join based on equality condition
+  e.gselect dname, ename from emp , dept where dept.deptno == emp.deptno;
+- 2) Inequijoin - join based on inequality condition(shows non matching rows of both the table)
+ e.g - select dname, ename from emp , dept where dept.deptno != emp.deptno;
+- 3)Outer Join - Join based on + sign 
+ e.g select dname, ename from emp, dept where dept.deptno = emp.deptno(+);
+ it shows matching rows of the tables plus non-matching rows of outer table
+ - outer table - table that is outer side of + sign
+ - emp table - child table , dept table - parent table
+ ---GO THROUGH NOTES 
+
+******************SUBQUERY**********************************
+- max 255 level of subquery allowed in mysql 
+- join is faster then subquery ,the more number of select statement the slower the statement will be
+- you cannot update or delete from a table from which ou are currently selecting other rdbms allows MySQL doesn't(read - write consistency problem) 
+- if subquery used in from clause then its called as 
+- multirow subquery - select * from emp where sal = any(select sal from emp where job = 'M');
+- Correlated subquery - faster than join 
+- whenever you have a join along with distinct to make it work faster use corelated subquery(use the exists operator)
+- select dname from dept where exists ( select deptno from emp where dept.deptno = emp.deptno)
+
+***************SET THEORY*******************************
+-union - will combine the o/p of both select statement suppress duplicates
+e.g. - select empo, ename rom emp1 UNION select empno, ename from emp2; 
+- here select empno , ename from emp1 UNION select empno , ename from emp order by 1 ;
+1 means first column not the first statement
+-UNION ALL- both outputs are combined but duplicates are not supressed
+e.g. select empno1, ename from emp1 UNION ALL select empo2, ename from emp2 order by 1;
+- INTERSECT - will return what is common in both the select statements and the duplicates are suppressed
+e.g. select empno1, ename from emp1 INTERSECT select empno, ename from emp2 order by 2;
+- EXCEPT - returns what is present in in first select statement and not in second select statement duplicates are suppressed
+USE OF SET - OUTER JOIN , large number of rows data is stored in multiple tables, recursion you select from the same table twice to make comparisons 
+
+******************PSEUDOCOLUMNS*************************
+fake columns , virtual columns
+not a column but you can use it in a select statement 
+uses - computed columns(ANNUAL "SAL*12"), EXPRESSIONS (SAL + COMM = NET), function based column(AVG_SAL avg(sal))
+e.g. LIMIT , OFFSET
+
+LIMIT - limits the rows in the output 
+e.g. select * from emp limit 3 ; (it will show only 3 rows)
+OFFSET - skips first x rows
+select * from emp limit 2 offset 2; ( it will show 2 rows but skips first 2 and show 2 rows from 3rd row);
+
+
+**************ROW ID ********************************
+-unique fixed length encrypted string of 18 char
+-row id is constant (if row is updated and its size increases in order to get more free space 
+- uses - 
+
+***************INDEXES******************************
+- used to speed up search operations, a select statement becomes faster with where clause
+- MySQL indexes are invoked automatically 
+- null not stored in index, duplicates are stored
+- select * from emp where is null; (very slow , pessimistic searching)
+- no upper limit on the number of indexes per table;
+- larger the no. of indexes slower the dml operation
+- cannot index text and blob

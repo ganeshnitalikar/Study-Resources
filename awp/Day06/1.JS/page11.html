@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const p1 = {
+            name: 'Anil',
+            age: 35,
+            city: 'Mumbai'
+        }
+
+        // const p2 = p1
+
+        //const p2 = { ...p1 } // Spread Operator
+        //p2.city = 'Pune'
+
+        const p2 = { ...p1, city: 'Pune', mobile: '9876543210' }
+
+        console.log(p1)
+        console.log(p2)
+    </script>
+</body>
+
+</html>

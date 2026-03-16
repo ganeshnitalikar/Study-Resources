@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media screen and (min-width:100px) {
+            #h1 {
+                display: none;
+            }
+
+            #h2 {
+                display: block;
+            }
+
+            body {
+                background-color: cadetblue;
+            }
+        }
+
+        @media screen and (min-width:720px) {
+            #h1 {
+                display: block;
+            }
+
+            #h2 {
+                display: none;
+            }
+
+            body {
+                background-color: beige;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h2 id="h1">This is heading for Desktop</h2>
+    <h2 id="h2">This is heading for Mobile</h2>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table>
+        <tbody>
+            <tr>
+                <td>
+                    <label for="">Email</label>
+                </td>
+                <td>
+                    : <input id="email" type="email" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="">Password</label>
+                </td>
+                <td>
+                    : <input id="password" type="password" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+
+                </td>
+                <td>
+                    <button onclick=" save()">Save</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script>
+        function save() {
+            const email = document.getElementById('email').value
+            const password = document.getElementById('password').value
+            if (email == '')
+                window.alert('Email is mandatory')
+            else
+                console.log(`email - ${email} , password - ${password}`)
+
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+
+demo01 : Equals method 
+
+demo2 : Shallow copy of reference 
+
+demo3 : shallow copy of instance 
+
+demo01: deep copy 
+Date class ( day , month ,year) (get , set) 
+Person class ( name , height , weight , birth) (get ,set) 
+
+
+demo02 -- String class
+// String class in Java -- represents immutable "sequence of characters"
+// length() returns number of chars
+// charAt() returns char at given index -- 0 to length()-1
+// "str" reference is created on "stack"
+// "Sunbeam" string literal/constant is created on String pool (in heap)
+* length(), charAt()(String is a class in java represents immutable "sequence of chars") 
+* new String objects are created on heap 
+* indexOf() ,lastIndexOf() (String str = "Sunbeam Infotech")
+* toUpperCase(), toLowerCase()(// strings are immutable.
+// operations performed on string will create a new object with modified contents.
+* concat()
+* substring()
+* split()
+* trim() // // trim() removes leading and trailing spaces from the string
+* format()
+
+## demo03 -- StringBuffer and StringBuilder
+* StringBuffer
+    * append()
+    * length(), capacity()=16 
+      // capacity is size of internal char array
+     // length is number of chars stored in that array
+    * reverse() (use ctor)
+    * equals() ( == , equals) //// equals() is not overridden in StringBuffer class.//	So Object.equals() is called, that compares references.
+* StringBuilder
+// StringBuffer (since Java 1.0) is thread-safe.
+// Internally uses synchronization objects, which slow down the execution.
+// StringBuilder (since Java 5.0) is not thread-safe.
+//Not using synchronization objects, due to which it is faster than StringBuffer.
+// StringBuilder methods are same as StringBuffer methods.
+    * reverse()
+
+
+*class Box(length , breadth , height) 
+//creating string with string concatenation is not efficient( space and time)
+// more efficient than string concatenation -- String.format() since Java 5.0
+// more efficient than string concatenation -- Since Java 1.0
+// more efficient than StringBuffer -- Since Java 5.0 
+
+*Equals method 
+
+* Resource management 
+

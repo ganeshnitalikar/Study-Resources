@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        class Date {
+            constructor(day, month, year) {
+                this.day = day
+                this.month = month
+                this.year = year
+            }
+            displayDate() {
+                return this.day + "/" + this.month + "/" + this.year
+            }
+        }
+
+        // Association
+        class Employee {
+            constructor(id, name, salary, day, month, year) {
+                this.id = id;
+                this.name = name
+                this.salary = salary
+                this.doj = new Date(day, month, year)
+            }
+            displayEmployee() {
+                console.log('Empid - ' + this.id)
+                console.log('Name - ' + this.name)
+                console.log('Salary - ' + this.salary)
+                console.log('Doj - ' + this.doj.displayDate())
+            }
+        }
+
+        const d1 = new Date(1, 1, 2001)
+        console.log('d1 - ' + d1.displayDate())
+        console.log(d1)
+
+        const e1 = new Employee(1, 'Anil', 10000, 2, 2, 2002)
+        e1.displayEmployee()
+        console.log(e1)
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+
+# File Commands
+
+1994  ls /bin/*sh
+1995  cat > msg.txt
+2002  man ls
+2004  ls -l
+2006  ls -l
+2009  ls -l
+2011  ls -l
+2013  ls -l
+2015  ls -l
+2017  ls -l
+2018  cat msg.txt
+2019  cat -ur msg.txt
+2020* cat +rwx msg.txt
+2022  ls-l
+2023  ls -l
+2025  ls -l
+2027  ls -l
+2028  cat msg.txt
+2029  ls -l
+2031  ls -l
+2033  ls -l
+2035  ls -l
+2037  ls -l
+2040  ls -l
+2042  pwd
+2043  ls
+2044  touch file1
+2045  ls
+2046  touch .file2
+2047  ls
+2048  ls -a
+2049  man ls
+2053  ls
+2054  cat fruits.txt
+2055  cat > fruits.txt
+2065  cat fruits.txt
+2067  cat >> fruits.txt
+2068  cat fruits.txt
+2070  cat fruits.txt
+2081  cat fruits.txt
+2084  ls
+2085  file fruits.txt
+2086  file grep/
+2092  ls -l -i -s
+2093  alias list="ls -i -l -s"
+2097  which ls
+-rw-rw-r-- 1 kiran kiran    0 Oct 25 09:43 file1
+ls: invalid option -- 'y'
+Try 'ls --help' for more information.
+err.txt  file1  fruits.txt  grep  msg.txt  out.txt
+4 out.txt, 4 msg.txt, 4 grep, 4 fruits.txt, 0 file1
+cat > taste.txt
+cat > select.txt
+cat select.txt
+cat > repeat.txt
+
+# Permissions
+
+2007  man chown
+2008  sudo chown :root msg.txt
+2010  sudo chown root:root msg.txt
+2012  sudo chown kiran:root msg.txt
+2014  man chmod
+2016  chmod -rwx msg.txt
+2021  chmod -u -r msg.txt
+2024  chmod -u-r msg.txt
+2026  chmod +rwx msg.txt
+2030  chmod 0700 msg.txt
+2032  chmod 0770 msg.txt
+2034  chmod 0777 msg.txt
+2036  chmod 0654 msg.txt
+2038  chmod 0799 msg.txt
+2039  chmod 777 msg.txt
+2041  chmod 999 msg.txt
+
+# Filters
+
+2056  head fruits.txt
+2057  head -n 5 fruits.txt
+2058  tail fruits.txt
+2059  tail -n 2 fruits.txt
+2060  man tail
+2061  man head
+2062  sort fruits.txt
+2063  sort -n fruits.txt
+2064  sort fruits.txt
+2066  uniq fruits.txt
+2069  uniq fruits.txt
+2071  uniq fruits.txt
+2072  uniq -n fruits.txt
+2073  uniq -k fruits.txt
+2074  uniq -d fruits.txt
+2075  man uniq
+2076  uniq -u fruits.txt
+2077  uniq -c fruits.txt
+2078  rev fruits.txt
+2079  man rev
+2080  tac fruits.txt
+2082  wc fruits.txt
+2083  man wc
+
+# System Info
+
+2087  uname
+2088  uname -a
+2091  uname -m
+asdfg
+
+# Text Processing
+
+2086  file grep/
+straberry
+drwxrwxr-x 2 kiran kiran 4096 Oct 25 06:15 grep
+err.txt  file1  fruits.txt  grep  msg.txt  out.txt
+cut: only one type of list may be specified
+Try 'cut --help' for more information.
+btrfs-control    loop0         ppp       tty13  tty38  tty62      ttyS28     vcsa2
+hidraw0          loop-control  stderr    tty3   tty54  ttyS2      vcs        zfs
+4 out.txt, 4 msg.txt, 4 grep, 4 fruits.txt, 0 file1
+grep "cake" taste.txt
+grep "good" taste.txt
+grep "is" taste.txt
+grep -n "is" taste.txt
+grep -c "is" taste.txt
+grep -v "is" taste.txt
+grep -w "is" taste.txt
+grep "Is" taste.txt
+grep -i "Is" taste.txt
+grep "^is" taste.txt
+grep "is$" taste.txt
+grep "^is$" taste.txt
+grep "dc" select.txt
+grep "dac" select.txt
+grep "dec" select.txt
+grep "doc" select.txt
+grep "d[aeo]c" select.txt
+grep "d[^aeo]c" select.txt
+grep "d[]c" select.txt
+grep "d.c" select.txt
+grep "d*c" select.txt
+grep "d\*c" select.txt
+grep "d[*]c" select.txt
+grep -F "d*c" select.txt
+fgrep "d*c" select.txt
+grep "dc" repeat.txt
+grep "dac" repeat.txt
+grep "da*c" repeat.txt
+grep "da?c" repeat.txt
+grep -E "da?c" repeat.txt
+egrep "da?c" repeat.txt
+egrep "da+c" repeat.txt
+egrep "da{3}c" repeat.txt
+egrep "da{6}c" repeat.txt
+egrep "da{3,6}c" repeat.txt
+egrep "da{,6}c" repeat.txt
+egrep "da{3,}c" repeat.txt
+egrep "daac" repeat.txt
+egrep "d[aa]c" repeat.txt
+egrep "d(aa)c" repeat.txt
+egrep "d[aa]{2}c" repeat.txt
+egrep "d(aa){2}c" repeat.txt
+grep "cake|good" taste.txt
+egrep "cake|good" taste.txt
+egrep "(cake|good)" taste.txt
+egrep "cake|goood" taste.txt
+
+# Miscellaneous
+
+2093  alias list="ls -i -l -s"
+2095  unalias list

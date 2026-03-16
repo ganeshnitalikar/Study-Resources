@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+      // get root element
+      const root = document.getElementById('root')
+
+      // objects
+      const p1 = { name: 'person1', age: 20, city: 'pune' }
+      const p2 = { name: 'person2', age: 10, city: 'mumbai' }
+
+      const p3 = { name: 'person3', presentAge: 40, address: 'nashik' }
+
+      function Person({ person }) {
+        return (
+          <div>
+            <h3>Person Information</h3>
+            <div>name: {person['name']}</div>
+            <div>age: {person['age']}</div>
+            <div>city: {person['city']}</div>
+          </div>
+        )
+      }
+
+      const div = (
+        <div>
+          <Person person={p1} />
+          <Person person={p2} />
+          <Person person={p3} />
+        </div>
+      )
+
+      // render the element
+      ReactDOM.createRoot(root).render(div)
+    </script>
+  </body>
+</html>

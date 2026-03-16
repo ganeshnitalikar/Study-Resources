@@ -1,0 +1,47 @@
+Dev Steps
+1. Add spring security starter dependency 
+- in the backend application.
+
+2. Replace Spring security generated user name & password , by your own .
+- Add them application.properties.
+
+3. Create Spring Security configuration class 
+3.1 to customize security filter chain
+- disable CSRF protection
+- disable HttpSession
+- disabled form login based authentication (by not adding it in the config)
+- enable Basic Auth.
+- added url based rules for authorization
+- added a rule saying , any other end points are secured.
+
+3.2  to configure UserDetailsService 
+- (to load user details from memory)
+- Configre a spring bean - UserDetailsService 
+ - implemented by InMemoryUserDetails manager
+(Remove user credentials from application.properties)
+
+3.3 Configure password encoder bean
+- in spring application class
+- to avoid circular bean dependency issue.
+
+4. Identify Security Requirements for the Healthcare backend
+& supply url based authorization rules.
+
+
+- public endpoints
+ - /swagger-ui/** , /v3/api-docs/**
+ /users/signin , /patients/signup , /doctors/signup
+/doctors  - view all docs info
+
+Patient 
+/patients/{userId} : method - GET specific pateint details
+/appointments/book - POST 
+appointments/patients/{userId}/upcoming
+
+Doctor 
+/appointments/doctors/{userId}/upcoming
+/doctors/{userId}
+
+Admin
+/patients - view all patients info
+/appointments - view all appointments
